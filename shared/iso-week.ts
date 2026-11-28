@@ -121,3 +121,16 @@ export function isFridayBerlinRunSlot(instant: Date, toleranceMinutes = 20): boo
   const slot = fridayBerlin830(weekId);
   return Math.abs(slot.getTime() - instant.getTime()) <= toleranceMinutes * 60 * 1000;
 }
+
+/**
+ * Late-run window: true from the week's 08:30 Europe/Berlin slot until the
+ * same instant seven days later. GitHub delays scheduled workflows by minutes
+ * to hours, so a scheduled run that fires after its slot should still proceed
+ * (the weekly pipeline is idempotent per week and the guard dedupes via the
+ * issue/<week> branch) instead of silently skipping the whole week.
+ */
+export function isWithinBerlinRunWeek(instant: Date): boolean {
+  const slot = fridayBerlin830(isoWeekIdOf(instant));
+  const t = instant.getTime();
+  return t >= slot.getTime() && t < slot.getTime() + 7 * 24 * 60 * 60 * 1000;
+}

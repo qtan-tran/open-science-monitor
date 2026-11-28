@@ -95,7 +95,7 @@ Guard rails:
 
 ### GitHub Action schedule
 
-`.github/workflows/weekly-issue.yml` runs two cron slots (`30 6` and `30 7` UTC on Fridays); `scripts/berlin-guard.ts` picks the one that is actually 08:30 Europe/Berlin under the current CET/CEST rule, so it never double-fires or shifts an hour. `workflow_dispatch` with a `week` input bypasses the guard for manual or catch-up runs.
+`.github/workflows/weekly-issue.yml` runs two cron slots (`30 6` and `30 7` UTC on Fridays); `scripts/berlin-guard.ts` picks the one that is actually 08:30 Europe/Berlin under the current CET/CEST rule, so it never double-fires or shifts an hour. GitHub can delay scheduled runs by minutes to hours; a delayed run still proceeds (the pipeline is idempotent per week) unless this week's `issue/<week>` branch already exists, so a late cron does not silently skip the week. `workflow_dispatch` with a `week` input bypasses the guard for manual or catch-up runs.
 
 ## Reviewing the weekly PR
 

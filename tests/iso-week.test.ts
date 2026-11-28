@@ -8,6 +8,7 @@ import {
   berlinWallClock,
   fridayBerlin830,
   isFridayBerlinRunSlot,
+  isWithinBerlinRunWeek,
   isoWeekIdOf,
   mondayOfIsoWeek,
 } from "../shared/iso-week.ts";
@@ -83,4 +84,20 @@ test("cron guard selects exactly one 08:30 Berlin slot per week", () => {
 test("atBerlinTime converts a Berlin wall time to the right instant", () => {
   assert.equal(atBerlinTime(new Date("2026-11-20T00:00:00Z"), 8, 30).toISOString(), "2026-11-20T07:30:00.000Z");
   assert.equal(atBerlinTime(new Date("2026-07-24T00:00:00Z"), 8, 30).toISOString(), "2026-07-24T06:30:00.000Z");
+});
+
+test("isWithinBerlinRunWeek covers the week after the slot, not before it", () => {
+  // The 08:30 Berlin slot itself and a delayed Friday run hours later.
+  assert.equal(isWithinBerlinRunWeek(new Date("2026-11-20T07:30:00Z")), true);
+  assert.equal(isWithinBerlinRunWeek(new Date("2026-11-20T17:35:00Z")), true);
+  // Saturday and late Sunday of the same ISO week (2026-11-22 is a Sunday).
+  assert.equal(isWithinBerlinRunWeek(new Date("2026-11-21T23:00:00Z")), true);
+  assert.equal(isWithinBerlinRunWeek(new Date("2026-11-22T23:00:00Z")), true);
+  // Before the slot on Friday (the CEST double-fire slot check).
+  assert.equal(isWithinBerlinRunWeek(new Date("2026-11-20T06:30:00Z")), false);
+  // Next ISO week: its own slot is still in the future.
+  assert.equal(isWithinBerlinRunWeek(new Date("2026-11-23T09:00:00Z")), false);
+  // Summer week: slot 06:30 UTC; the other cron at 07:30 UTC is after the slot.
+  assert.equal(isWithinBerlinRunWeek(new Date("2026-07-24T06:30:00Z")), true);
+  assert.equal(isWithinBerlinRunWeek(new Date("2026-07-24T07:30:00Z")), true);
 });

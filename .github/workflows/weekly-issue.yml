@@ -4,8 +4,10 @@
 # year-round, whatever the DST state:
 #   - "30 6 * * 5" UTC is 08:30 Berlin during CEST (late Mar .. late Oct)
 #   - "30 7 * * 5" UTC is 08:30 Berlin during CET  (late Oct .. late Mar)
-# scripts/berlin-guard.ts checks the actual Berlin wall clock and exits 1 for
-# the slot that is NOT 08:30, so a week never double-fires or shifts an hour.
+# scripts/berlin-guard.ts checks the actual Berlin wall clock: the slot that
+# is 08:30 Europe/Berlin runs the pipeline; the other exits cleanly. A slot
+# delayed by GitHub still runs unless this week's issue/<week> branch already
+# exists (the pipeline is idempotent), so a late cron does not skip the week.
 # workflow_dispatch bypasses the guard for manual or catch-up runs.
 #
 # Outputs: one branch issue/<ISO-week> + one update-or-open PR per week
