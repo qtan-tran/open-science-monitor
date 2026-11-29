@@ -1,34 +1,38 @@
 # Open Science Monitor — 2026-W48 (23 November 2026 – 27 November 2026)
 
-> Draft issue — pending editorial review. Merge the issue PR to publish. Generated 2026-11-29T07:33:47.504Z. 10 item(s) recorded within the monitored source list. Source failures and coverage notes: see run report in `data/issues/2026-W48.json`.
+> Published. Generated 2026-11-29T07:33:47.504Z. 5 item(s) recorded within the monitored source list. Source failures and coverage notes: see run report in `data/issues/2026-W48.json`.
 
-10 item(s) cleared the relevance gate. Editorial review pending.
+A short, infrastructure-heavy week: SPARC launched a Subscribe to Open offer registry, EIFL renewed its De Gruyter Brill agreement (free reading in 22 partner countries, discounted APCs and free publishing in 127 S2O journals), DORA's assessment-reform action groups published interim reports (a Glossary of Researcher Assessment, and the Beyond-the-Article update), and ORCID and DORA demonstrated PID-anchored workflows for responsible assessment.
+
+## Overall signal
+
+The connective thread this week is shared infrastructure for reform: registries, glossaries and consortium agreements that let many institutions act at once instead of each negotiating alone.
 
 ## 1. Building Automated, PID-Anchored Workflows with ORCID and DORA
 
-**DORA (San Francisco Declaration on Research Assessment)** — new · Global · topics: research-assessment · announcement · unverified
+**DORA (San Francisco Declaration on Research Assessment)** — new · Global · topics: research-assessment, infrastructure · announcement
 
 Published: 2026-11-26 · Recorded: 2026-11-29
 
 Sources: [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/11/26/orcid-and-dora/) (primary)
 
-**What changed:** Pending editorial review. DORA (San Francisco Declaration on Research Assessment) title: "Building Automated, PID-Anchored Workflows with ORCID and DORA". The post Building Automated, PID-Anchored Workflows with ORCID and DORA appeared first on DORA . (Auto-stub; verify against the source before publishing.)
+**What changed:** ORCID and DORA co-hosted a webinar on how PID infrastructure supports responsible research assessment: ORCID records, contributor information and CRediT roles act as validated Trust Markers, enabling automated narrative CVs, recognition of diverse outputs (datasets, software, peer review), and reduced administrative data entry. The session included an early look at DORA's forthcoming Practical Guide for scholarly communication.
 
-**Why it matters:** Pending editorial review. Editorial relevance from DORA (San Francisco Declaration on Research Assessment) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** Responsible assessment policy fails in practice without infrastructure institutions can automate: validated, provenance-checked metadata is what lets evaluation move beyond journal-based metrics without drowning staff in manual reporting, and trustworthy metadata becomes more central as AI enters discovery and evaluation.
 
 Event ID: `evt-building-automated-pid-anchored-workflows-with-f886a1a5`
 
 ## 2. EIFL renews agreement with De Gruyter Brill
 
-**EIFL (Electronic Information for Libraries)** — new · Global · topics: apc-bpc · announcement · unverified
+**EIFL (Electronic Information for Libraries)** — new · Global · topics: transformative-agreements, apc-bpc · announcement
 
 Published: 2026-11-25 · Recorded: 2026-11-29
 
 Sources: [EIFL (Electronic Information for Libraries)](https://www.eifl.net/news/eifl-renews-agreement-de-gruyter-brill) (primary)
 
-**What changed:** Pending editorial review. EIFL (Electronic Information for Libraries) title: "EIFL renews agreement with De Gruyter Brill". EIFL’s renewed agreement with De Gruyter Brill provides free and discounted reading access to the De Gruyter Brill journals collection of 640 behind the paywall titles. Online subscribers in 22 EIFL partner countries receive free access to all volumes of these journals, going ba… (Auto-stub; verify against the source before publishing.)
+**What changed:** EIFL renewed its agreement with De Gruyter Brill: online subscribers in 22 EIFL partner countries get free access to all volumes of 640 paywalled journal titles back to Volume 1, authors from 19 partner countries get discounted APCs in 74 fully open access journals, and all EIFL countries can publish free of charge in 127 Subscribe to Open (S2O) journals.
 
-**Why it matters:** Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** The agreement bundles reading access, discounted APCs and free S2O publishing for research communities that otherwise face hard paywalls; it is also a working example of a national-consortia deal structured around S2O rather than APCs alone.
 
 Event ID: `evt-eifl-renews-agreement-with-de-gruyter-46e31e6a`
 
@@ -48,101 +52,31 @@ Event ID: `evt-interim-progress-report-on-a-beyond-c8527f81`
 
 ## 4. Interim Progress Report on a “Glossary of Researcher Assessment” Action Group: Learnings and Next Steps
 
-**DORA (San Francisco Declaration on Research Assessment)** — new · Global · topics: research-assessment · report · unverified
+**DORA (San Francisco Declaration on Research Assessment)** — new · Global · topics: research-assessment · report
 
 Published: 2026-11-23 · Recorded: 2026-11-29
 
 Sources: [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/11/23/glossary-update/) (primary)
 
-**What changed:** Pending editorial review. DORA (San Francisco Declaration on Research Assessment) title: "Interim Progress Report on a “Glossary of Researcher Assessment” Action Group: Learnings and Next Steps". The post Interim Progress Report on a “Glossary of Researcher Assessment” Action Group: Learnings and Next Steps appeared first on DORA . (Auto-stub; verify against the source before publishing.)
+**What changed:** DORA published an interim report from the Glossary of Researcher Assessment action group (co-led by Lizzie Gadd, REGA/Loughborough University, and Giovanna Lima, DORA; six convenings March-October 2026): after reviewing assessment frameworks, policies and career assessment matrices, the group found substantial variation in terminology and practice, and is developing a shared glossary so researchers, institutions, funders and policymakers can compare approaches and implement reform.
 
-**Why it matters:** Pending editorial review. Editorial relevance from DORA (San Francisco Declaration on Research Assessment) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** Assessment reform initiatives worldwide use inconsistent vocabulary for the same concepts, which makes comparison and coordination harder than the substance of the reforms; a common glossary is the coordination layer the movement currently lacks.
 
 Event ID: `evt-interim-progress-report-on-a-glossary-8f51e218`
 
-## 5. £49 million funding announced for UK creative industries
+## 5. SPARC Unveils Subscribe to Open (S2O) Offer Registry
 
-**UK Research and Innovation (UKRI)** — new · Europe · topics: oa-policy · announcement · unverified
-
-Published: 2026-11-25 · Recorded: 2026-11-29
-
-Sources: [UK Research and Innovation (UKRI)](https://www.ukri.org/news/49-million-funding-announced-for-uk-creative-industries/) (primary)
-
-**What changed:** Pending editorial review. UK Research and Innovation (UKRI) title: "£49 million funding announced for UK creative industries". £49 million of government funding will help dozens of creative businesses and hubs from South Wales to Glasgow innovate, grow, create jobs and compete globally. AHRC Innovate UK UKRI (Auto-stub; verify against the source before publishing.)
-
-**Why it matters:** Pending editorial review. Editorial relevance from UK Research and Innovation (UKRI) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
-
-Event ID: `evt-49-million-funding-announced-for-uk-d3baf715`
-
-## 6. Podcast: Helping doctors save lives before it's too late
-
-**US National Science Foundation (NSF)** — new · North America · topics: oa-policy · announcement · unverified
-
-Published: 2026-11-23 · Recorded: 2026-11-29
-
-Sources: [US National Science Foundation (NSF)](https://www.nsf.gov/news/podcast-helping-doctors-save-lives-its-too-late) (primary)
-
-**What changed:** Pending editorial review. US National Science Foundation (NSF) title: "Podcast: Helping doctors save lives before it's too late". NSF-supported researcher Suchi Saria discusses the development and implementation of a real-time super intelligence system that is saving lives by monitoring for signs of sepsis... (Auto-stub; verify against the source before publishing.)
-
-**Why it matters:** Pending editorial review. Editorial relevance from US National Science Foundation (NSF) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
-
-Event ID: `evt-podcast-helping-doctors-save-lives-before-fff91f39`
-
-## 7. Podcast: Tiny robots could revolutionize medicine
-
-**US National Science Foundation (NSF)** — new · North America · topics: oa-policy · announcement · unverified
-
-Published: 2026-11-23 · Recorded: 2026-11-29
-
-Sources: [US National Science Foundation (NSF)](https://www.nsf.gov/news/podcast-tiny-robots-could-revolutionize-medicine) (primary)
-
-**What changed:** Pending editorial review. US National Science Foundation (NSF) title: "Podcast: Tiny robots could revolutionize medicine". Sambeeta Das discusses her work developing micro robotics for a variety of biomedical applications including treating blood clots, medicine delivery, and cellular patterning... (Auto-stub; verify against the source before publishing.)
-
-**Why it matters:** Pending editorial review. Editorial relevance from US National Science Foundation (NSF) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
-
-Event ID: `evt-podcast-tiny-robots-could-revolutionize-medicine-5e4a9c93`
-
-## 8. SPARC Unveils Subscribe to Open (S2O) Offer Registry
-
-**SPARC** — new · North America · topics: oa-policy · announcement · unverified
+**SPARC** — new · North America · topics: business-models · announcement
 
 Published: 2026-11-23 · Recorded: 2026-11-29
 
 Sources: [SPARC](https://sparcopen.org/news/2026/sparc-unveils-subscribe-to-open-s2o-offer-registry/) (primary)
 
-**What changed:** Pending editorial review. SPARC title: "SPARC Unveils Subscribe to Open (S2O) Offer Registry". The post SPARC Unveils Subscribe to Open (S2O) Offer Registry appeared first on SPARC . (Auto-stub; verify against the source before publishing.)
+**What changed:** SPARC launched an S2O Offer Registry: a central, continuously updated listing of Subscribe to Open offers, initially covering about 15 publishers and aggregators, with details of OA eligibility, exclusive benefits, costs and offer deadlines. Librarians can filter by title or policy details; publishers submit offers via SPARC.
 
-**Why it matters:** Pending editorial review. Editorial relevance from SPARC not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** S2O opens a journal's content when an annual subscription target is met, but librarians have had to track scattered offers by hand. A trusted registry lowers that cost, makes S2O outcomes visible, and gives APC-free journals a funding model they can actually be discovered under.
 
 Event ID: `evt-sparc-unveils-subscribe-to-open-s2o-478b125b`
-
-## 9. STFC software reveals how spinal discs respond to pressure
-
-**UK Research and Innovation (UKRI)** — new · Europe · topics: oa-policy · announcement · unverified
-
-Published: 2026-11-20 · Recorded: 2026-11-29
-
-Sources: [UK Research and Innovation (UKRI)](https://www.ukri.org/news/stfc-software-reveals-how-spinal-discs-respond-to-pressure/) (primary)
-
-**What changed:** Pending editorial review. UK Research and Innovation (UKRI) title: "STFC software reveals how spinal discs respond to pressure". Software has helped researchers turn complex 3D X-ray images into precise measurements. STFC UKRI (Auto-stub; verify against the source before publishing.)
-
-**Why it matters:** Pending editorial review. Editorial relevance from UK Research and Innovation (UKRI) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
-
-Event ID: `evt-stfc-software-reveals-how-spinal-discs-be5ec58e`
-
-## 10. UKRI invests £14m to help young people into education and work
-
-**UK Research and Innovation (UKRI)** — new · Europe · topics: oa-policy · announcement · unverified
-
-Published: 2026-11-26 · Recorded: 2026-11-29
-
-Sources: [UK Research and Innovation (UKRI)](https://www.ukri.org/news/ukri-invests-14m-to-help-young-people-into-education-and-work/) (primary)
-
-**What changed:** Pending editorial review. UK Research and Innovation (UKRI) title: "UKRI invests £14m to help young people into education and work". UKRI's Skills for NEET Young People Challenge will develop ways of improving education, training and employment engagement and opportunities for young people. UKRI (Auto-stub; verify against the source before publishing.)
-
-**Why it matters:** Pending editorial review. Editorial relevance from UK Research and Innovation (UKRI) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
-
-Event ID: `evt-ukri-invests-14m-to-help-young-156e6add`
 
 ## Run report (2026-W48)
 

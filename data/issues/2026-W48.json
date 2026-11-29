@@ -2,24 +2,19 @@
   "id": "2026-W48",
   "week_start": "2026-11-23",
   "generated_at": "2026-11-29T07:33:47.504Z",
-  "status": "draft",
-  "summary": "10 item(s) cleared the relevance gate. Editorial review pending.",
-  "signal": "",
-  "headline_event": "evt-building-automated-pid-anchored-workflows-with-f886a1a5",
+  "status": "published",
+  "summary": "A short, infrastructure-heavy week: SPARC launched a Subscribe to Open offer registry, EIFL renewed its De Gruyter Brill agreement (free reading in 22 partner countries, discounted APCs and free publishing in 127 S2O journals), DORA's assessment-reform action groups published interim reports (a Glossary of Researcher Assessment, and the Beyond-the-Article update), and ORCID and DORA demonstrated PID-anchored workflows for responsible assessment.",
+  "signal": "The connective thread this week is shared infrastructure for reform: registries, glossaries and consortium agreements that let many institutions act at once instead of each negotiating alone.",
+  "headline_event": "evt-sparc-unveils-subscribe-to-open-s2o-478b125b",
   "items": [
     "evt-building-automated-pid-anchored-workflows-with-f886a1a5",
     "evt-eifl-renews-agreement-with-de-gruyter-46e31e6a",
     "evt-interim-progress-report-on-a-beyond-c8527f81",
     "evt-interim-progress-report-on-a-glossary-8f51e218",
-    "evt-49-million-funding-announced-for-uk-d3baf715",
-    "evt-podcast-helping-doctors-save-lives-before-fff91f39",
-    "evt-podcast-tiny-robots-could-revolutionize-medicine-5e4a9c93",
-    "evt-sparc-unveils-subscribe-to-open-s2o-478b125b",
-    "evt-stfc-software-reveals-how-spinal-discs-be5ec58e",
-    "evt-ukri-invests-14m-to-help-young-156e6add"
+    "evt-sparc-unveils-subscribe-to-open-s2o-478b125b"
   ],
   "counts": {
-    "items": 10,
+    "items": 5,
     "candidates": 28,
     "sources_checked": 18,
     "sources_failed": 3

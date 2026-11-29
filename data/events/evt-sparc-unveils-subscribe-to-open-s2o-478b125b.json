@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-sparc-unveils-subscribe-to-open-s2o-478b125b",
   "merged_from": [],
   "org_type": "initiative",
@@ -30,9 +30,9 @@
   "supersedes": null,
   "title": "SPARC Unveils Subscribe to Open (S2O) Offer Registry",
   "topics": [
-    "oa-policy"
+    "business-models"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. SPARC title: \"SPARC Unveils Subscribe to Open (S2O) Offer Registry\". The post SPARC Unveils Subscribe to Open (S2O) Offer Registry appeared first on SPARC . (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from SPARC not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "SPARC launched an S2O Offer Registry: a central, continuously updated listing of Subscribe to Open offers, initially covering about 15 publishers and aggregators, with details of OA eligibility, exclusive benefits, costs and offer deadlines. Librarians can filter by title or policy details; publishers submit offers via SPARC.",
+  "why_it_matters": "S2O opens a journal's content when an annual subscription target is met, but librarians have had to track scattered offers by hand. A trusted registry lowers that cost, makes S2O outcomes visible, and gives APC-free journals a funding model they can actually be discovered under."
 }

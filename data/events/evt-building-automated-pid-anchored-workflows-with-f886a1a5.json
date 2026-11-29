@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-building-automated-pid-anchored-workflows-with-f886a1a5",
   "merged_from": [],
   "org_type": "initiative",
@@ -30,9 +30,10 @@
   "supersedes": null,
   "title": "Building Automated, PID-Anchored Workflows with ORCID and DORA",
   "topics": [
-    "research-assessment"
+    "research-assessment",
+    "infrastructure"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. DORA (San Francisco Declaration on Research Assessment) title: \"Building Automated, PID-Anchored Workflows with ORCID and DORA\". The post Building Automated, PID-Anchored Workflows with ORCID and DORA appeared first on DORA . (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from DORA (San Francisco Declaration on Research Assessment) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "ORCID and DORA co-hosted a webinar on how PID infrastructure supports responsible research assessment: ORCID records, contributor information and CRediT roles act as validated Trust Markers, enabling automated narrative CVs, recognition of diverse outputs (datasets, software, peer review), and reduced administrative data entry. The session included an early look at DORA's forthcoming Practical Guide for scholarly communication.",
+  "why_it_matters": "Responsible assessment policy fails in practice without infrastructure institutions can automate: validated, provenance-checked metadata is what lets evaluation move beyond journal-based metrics without drowning staff in manual reporting, and trustworthy metadata becomes more central as AI enters discovery and evaluation."
 }

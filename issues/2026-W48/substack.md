@@ -5,19 +5,21 @@
 
 # Lede (draft)
 
-10 item(s) cleared the relevance gate. Editorial review pending.
+A short, infrastructure-heavy week: SPARC launched a Subscribe to Open offer registry, EIFL renewed its De Gruyter Brill agreement (free reading in 22 partner countries, discounted APCs and free publishing in 127 S2O journals), DORA's assessment-reform action groups published interim reports (a Glossary of Researcher Assessment, and the Beyond-the-Article update), and ORCID and DORA demonstrated PID-anchored workflows for responsible assessment.
+
+The connective thread this week is shared infrastructure for reform: registries, glossaries and consortium agreements that let many institutions act at once instead of each negotiating alone.
 
 # Highlights (draft order)
 
 **1. Building Automated, PID-Anchored Workflows with ORCID and DORA** — DORA (San Francisco Declaration on Research Assessment)
 
-DORA (San Francisco Declaration on Research Assessment) title: "Building Automated, PID-Anchored Workflows with ORCID and DORA".
+ORCID and DORA co-hosted a webinar on how PID infrastructure supports responsible research assessment: ORCID records, contributor information and CRediT roles act as validated Trust Markers, enabling automated narrative…
 
 - [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/11/26/orcid-and-dora/)
 
 **2. EIFL renews agreement with De Gruyter Brill** — EIFL (Electronic Information for Libraries)
 
-EIFL (Electronic Information for Libraries) title: "EIFL renews agreement with De Gruyter Brill".
+EIFL renewed its agreement with De Gruyter Brill: online subscribers in 22 EIFL partner countries get free access to all volumes of 640 paywalled journal titles back to Volume 1, authors from 19 partner countries get di…
 
 - [EIFL (Electronic Information for Libraries)](https://www.eifl.net/news/eifl-renews-agreement-de-gruyter-brill)
 
@@ -29,45 +31,15 @@ DORA published an interim report from the "Beyond the Article" action group (co-
 
 **4. Interim Progress Report on a “Glossary of Researcher Assessment” Action Group: Learnings and Next Steps** — DORA (San Francisco Declaration on Research Assessment)
 
-DORA (San Francisco Declaration on Research Assessment) title: "Interim Progress Report on a “Glossary of Researcher Assessment” Action Group: Learnings and Next Steps".
+DORA published an interim report from the Glossary of Researcher Assessment action group (co-led by Lizzie Gadd, REGA/Loughborough University, and Giovanna Lima, DORA; six convenings March-October 2026): after reviewing…
 
 - [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/11/23/glossary-update/)
 
-**5. £49 million funding announced for UK creative industries** — UK Research and Innovation (UKRI)
+**5. SPARC Unveils Subscribe to Open (S2O) Offer Registry** — SPARC
 
-UK Research and Innovation (UKRI) title: "£49 million funding announced for UK creative industries".
-
-- [UK Research and Innovation (UKRI)](https://www.ukri.org/news/49-million-funding-announced-for-uk-creative-industries/)
-
-**6. Podcast: Helping doctors save lives before it's too late** — US National Science Foundation (NSF)
-
-US National Science Foundation (NSF) title: "Podcast: Helping doctors save lives before it's too late".
-
-- [US National Science Foundation (NSF)](https://www.nsf.gov/news/podcast-helping-doctors-save-lives-its-too-late)
-
-**7. Podcast: Tiny robots could revolutionize medicine** — US National Science Foundation (NSF)
-
-US National Science Foundation (NSF) title: "Podcast: Tiny robots could revolutionize medicine".
-
-- [US National Science Foundation (NSF)](https://www.nsf.gov/news/podcast-tiny-robots-could-revolutionize-medicine)
-
-**8. SPARC Unveils Subscribe to Open (S2O) Offer Registry** — SPARC
-
-SPARC title: "SPARC Unveils Subscribe to Open (S2O) Offer Registry".
+SPARC launched an S2O Offer Registry: a central, continuously updated listing of Subscribe to Open offers, initially covering about 15 publishers and aggregators, with details of OA eligibility, exclusive benefits, cost…
 
 - [SPARC](https://sparcopen.org/news/2026/sparc-unveils-subscribe-to-open-s2o-offer-registry/)
-
-**9. STFC software reveals how spinal discs respond to pressure** — UK Research and Innovation (UKRI)
-
-UK Research and Innovation (UKRI) title: "STFC software reveals how spinal discs respond to pressure".
-
-- [UK Research and Innovation (UKRI)](https://www.ukri.org/news/stfc-software-reveals-how-spinal-discs-respond-to-pressure/)
-
-**10. UKRI invests £14m to help young people into education and work** — UK Research and Innovation (UKRI)
-
-UK Research and Innovation (UKRI) title: "UKRI invests £14m to help young people into education and work".
-
-- [UK Research and Innovation (UKRI)](https://www.ukri.org/news/ukri-invests-14m-to-help-young-people-into-education-and-work/)
 
 ---
 

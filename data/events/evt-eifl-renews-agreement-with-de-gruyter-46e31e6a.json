@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-eifl-renews-agreement-with-de-gruyter-46e31e6a",
   "merged_from": [],
   "org_type": "library-association",
@@ -30,9 +30,10 @@
   "supersedes": null,
   "title": "EIFL renews agreement with De Gruyter Brill",
   "topics": [
+    "transformative-agreements",
     "apc-bpc"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. EIFL (Electronic Information for Libraries) title: \"EIFL renews agreement with De Gruyter Brill\". EIFL’s renewed agreement with De Gruyter Brill provides free and discounted reading access to the De Gruyter Brill journals collection of 640 behind the paywall titles. Online subscribers in 22 EIFL partner countries receive free access to all volumes of these journals, going ba… (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "EIFL renewed its agreement with De Gruyter Brill: online subscribers in 22 EIFL partner countries get free access to all volumes of 640 paywalled journal titles back to Volume 1, authors from 19 partner countries get discounted APCs in 74 fully open access journals, and all EIFL countries can publish free of charge in 127 Subscribe to Open (S2O) journals.",
+  "why_it_matters": "The agreement bundles reading access, discounted APCs and free S2O publishing for research communities that otherwise face hard paywalls; it is also a working example of a national-consortia deal structured around S2O rather than APCs alone."
 }
