@@ -52,9 +52,9 @@ Event ID: `evt-financial-sustainability-planning-toolkit-for-diamond-c18182f2`
 
 ## 4. Interim Progress Report on a “Beyond the Article” Action Group: Learnings and Next Steps
 
-**DORA (San Francisco Declaration on Research Assessment)** — new · Global · topics: research-assessment · report
+**DORA (San Francisco Declaration on Research Assessment)** — updated · Global · topics: research-assessment · report
 
-Published: 2026-11-20 · Recorded: 2026-11-20
+Published: 2026-11-20 · Updated: 2026-11-20 · Recorded: 2026-11-20
 
 Sources: [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/11/20/beyond-article-update/) (primary)
 
