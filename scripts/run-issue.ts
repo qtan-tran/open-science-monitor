@@ -32,8 +32,8 @@ import { collectAll } from "./pipeline/collect.ts";
 import { eventsFromFeedItems, saveEvent } from "./pipeline/events.ts";
 import { applySuggestions, draftSuggestions, llmConfigFromEnv } from "./pipeline/llm.ts";
 import { nowIsoInstant, todayIso } from "./pipeline/normalize.ts";
-import { renderIssueHtml, renderIssueMarkdown, renderIssueSubstack } from "./pipeline/render.ts";
 import { gitPrepare, gitFinalize } from "./pipeline/git-ci.ts";
+import { renderAllIssueOutputs } from "./render-issue-outputs.ts";
 
 // When strictly fewer than this share of feeds succeed, fail loudly rather
 // than publish a deceptively thin issue.
@@ -345,9 +345,11 @@ async function main(): Promise<void> {
 
   for (const c of shortSorted) saveEvent(root, eventMap.get(c.candidate.event.id)!);
   writeJson(issuePath, issue);
-  writeText(path.join(issueDir, "index.md"), renderIssueMarkdown(issue, sortedEvents, { siteName: siteCfg.site.name, repoUrl: siteCfg.site.repo_url }));
-  writeText(path.join(issueDir, "index.html"), renderIssueHtml(issue, sortedEvents, { siteName: siteCfg.site.name, repoUrl: siteCfg.site.repo_url }));
-  writeText(path.join(issueDir, "substack.md"), renderIssueSubstack(issue, sortedEvents));
+  // Re-render EVERY week's outputs, not just this one: a run can update an
+  // event that already appeared in an earlier week (status, dates, edits),
+  // and that week's index.md/index.html must match the dataset again or the
+  // deploy-pages render check fails. Unchanged weeks re-render byte-identical.
+  renderAllIssueOutputs(root);
 
   // Source status: record what this run actually checked.
   const statusFile = path.join(root, "data", "source-status.json");
