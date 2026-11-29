@@ -1,0 +1,25 @@
+{
+  "week": "2026-W48",
+  "status": "ok",
+  "at": "2026-11-29T07:33:47.504Z",
+  "counts": {
+    "items": 10,
+    "candidates": 28,
+    "sources_checked": 18,
+    "sources_failed": 3
+  },
+  "failures": [
+    {
+      "id": "anr",
+      "error": "HTTP 415 Unsupported Media Type"
+    },
+    {
+      "id": "ardc",
+      "error": "HTTP 415 Unsupported Media Type"
+    },
+    {
+      "id": "oaspa",
+      "error": "HTTP 415 Unsupported Media Type"
+    }
+  ]
+}

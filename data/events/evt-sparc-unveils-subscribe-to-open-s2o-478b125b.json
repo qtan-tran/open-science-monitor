@@ -1,0 +1,38 @@
+{
+  "appearances": [
+    "2026-W48"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-11-29",
+    "effective": null,
+    "published": "2026-11-23",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "pending",
+  "id": "evt-sparc-unveils-subscribe-to-open-s2o-478b125b",
+  "merged_from": [],
+  "org_type": "initiative",
+  "organization": "SPARC",
+  "policy_id": null,
+  "region": "North America",
+  "slug": "sparc-unveils-subscribe-to-open-s2o-478b125b",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "SPARC",
+      "source_id": "sparc",
+      "url": "https://sparcopen.org/news/2026/sparc-unveils-subscribe-to-open-s2o-offer-registry/"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "SPARC Unveils Subscribe to Open (S2O) Offer Registry",
+  "topics": [
+    "oa-policy"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. SPARC title: \"SPARC Unveils Subscribe to Open (S2O) Offer Registry\". The post SPARC Unveils Subscribe to Open (S2O) Offer Registry appeared first on SPARC . (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from SPARC not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}

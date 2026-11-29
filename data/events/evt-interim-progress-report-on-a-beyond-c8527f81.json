@@ -1,13 +1,14 @@
 {
   "appearances": [
-    "2026-W47"
+    "2026-W47",
+    "2026-W48"
   ],
   "dates": {
     "consultation_deadline": null,
     "discovered": "2026-11-20",
     "effective": null,
     "published": "2026-11-20",
-    "updated": null
+    "updated": "2026-11-20"
   },
   "doc_type": "report",
   "editorial_status": "edited",
@@ -26,7 +27,7 @@
       "url": "https://sfdora.org/2026/11/20/beyond-article-update/"
     }
   ],
-  "status": "new",
+  "status": "updated",
   "supersedes": null,
   "title": "Interim Progress Report on a “Beyond the Article” Action Group: Learnings and Next Steps",
   "topics": [
