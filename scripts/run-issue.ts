@@ -194,11 +194,12 @@ async function main(): Promise<void> {
       title: c.candidate.event.title,
       reason: "older publication surfaced only now; before the collection window",
     }));
-  // Relevance gate: editorial candidates need at least one topic match or a
-  // core source. Everything else is recorded as checked-but-not-shortlisted.
-  const shortlisted = inWindow.filter(
-    ({ candidate, scored }) => scored.score > 0 || byId.get(candidate.primarySources[0]?.source_id ?? "")?.priority === "core",
-  );
+  // Relevance gate: an item enters only when the topic lexicon scores it.
+  // Core sources are NOT bypassed: ukri/nsf run broad general-news feeds and
+  // letting every core item through filled W47 with 15 off-topic items (and
+  // re-imported a deleted one). If a genuinely relevant core-source item ever
+  // scores 0, the fix is to extend the lexicon pattern, not to bypass the gate.
+  const shortlisted = inWindow.filter(({ scored }) => scored.score > 0);
   const rejected = inWindow.filter((x) => !shortlisted.includes(x));
   const shortSorted = shortlisted
     .sort((a, b) => b.scored.score - a.scored.score || a.candidate.event.title.localeCompare(b.candidate.event.title))

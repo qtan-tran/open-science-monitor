@@ -12,7 +12,7 @@ interface TopicLexicon {
 const LEXICON: TopicLexicon[] = [
   {
     topic: "oa-policy",
-    patterns: [/open access polic/i, /\boa polic/i, /public access/, /oa mandate/i, /open science polic/i],
+    patterns: [/open access polic/i, /\boa polic/i, /public access/, /oa mandate/i, /open science polic/i, /\bopen access\b/i, /\bopen science\b/i],
     weight: 2,
   },
   {
@@ -28,14 +28,14 @@ const LEXICON: TopicLexicon[] = [
     weight: 2,
   },
   { topic: "transformative-agreements", patterns: [/transformative (agreement|arrangement)/i, /read (and|&) publish/i, /publish (and|&) read/i], weight: 2 },
-  { topic: "business-models", patterns: [/business model/i, /subscription/i, /big deal/i, /pricing/i, /journals? market/i], weight: 1 },
+  { topic: "business-models", patterns: [/business model/i, /subscription/i, /big deal/i, /pricing/i, /journals? market/i, /subscribe to open/i, /\bs2o\b/i], weight: 1 },
   { topic: "repositories", patterns: [/repositor(y|ies)/i, /zenodo/i, /green open access/i, /\boai-pmh\b/i, /institutional archive/i], weight: 1 },
   { topic: "rights-retention", patterns: [/rights retention/i, /\brrs\b/i, /secondary publication right/i, /copyright.{0,40}(retention|policy)/i], weight: 2 },
   { topic: "licensing", patterns: [/licen[cs]e/i, /licensing/i, /cc[- ]by/i, /creative commons/i, /public domain/i], weight: 1 },
-  { topic: "research-data", patterns: [/research data/i, /data management plan/i, /\bfair\b.{0,20}data/i, /data sharing/i, /data polic/i, /\bfair principles/i], weight: 2 },
+  { topic: "research-data", patterns: [/research data/i, /data management plan/i, /\bfair\b.{0,20}data/i, /data sharing/i, /data polic/i, /\bfair principles/i, /\bopen data\b/i], weight: 2 },
   {
     topic: "research-assessment",
-    patterns: [/research assessment/i, /research evaluation/i, /\b(dora|coara)\b/i, /responsible (assessment|evaluation)/i, /narrative cv/i, /\bh-index\b/i, /research metrics/i, /recognition (and|&) rewards/i],
+    patterns: [/research assessment/i, /research evaluation/i, /\b(dora|coara)\b/i, /responsible (assessment|evaluation)/i, /narrative cv/i, /\bh-index\b/i, /research metrics/i, /recognition (and|&) rewards/i, /\bpeer review/i, /\bpreprints?\b/i],
     weight: 2,
   },
   { topic: "equity", patterns: [/equity/i, /global south/i, /low[- ](?:and|&)? ?middle[- ]income/i, /\blmics?\b/i, /inequalit/i, /inclusion/i], weight: 1 },

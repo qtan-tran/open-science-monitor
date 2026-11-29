@@ -10,6 +10,11 @@ export type FetchLike = (url: string, init?: RequestInit) => Promise<Response>;
 export const USER_AGENT =
   "Mozilla/5.0 (compatible; OpenScienceMonitor/0.1; +https://github.com/qtan-tran/open-science-monitor)";
 
+const FEED_HEADERS: Record<string, string> = {
+  "user-agent": USER_AGENT,
+  accept: "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+};
+
 export class FeedFetchError extends Error {
   readonly sourceId: string;
 
@@ -17,6 +22,31 @@ export class FeedFetchError extends Error {
     super(message);
     this.name = "FeedFetchError";
     this.sourceId = sourceId;
+  }
+}
+
+// Some sites' WAFs reject the monitor UA from cloud IPs (the GitHub Actions
+// runner saw HTTP 403/415 from anr/ardc/oaspa while the same requests succeed
+// from elsewhere), so retry once with plain browser headers before recording
+// a failure.
+const BROWSER_HEADERS: Record<string, string> = {
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Gecko/20100101 Firefox/133.0",
+  accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+};
+const RETRYABLE_STATUSES = new Set([401, 403, 415, 429, 503]);
+
+async function fetchFeedResponse(
+  fetchFn: FetchLike,
+  url: string,
+  headers: Record<string, string>,
+  timeoutMs: number,
+): Promise<Response> {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), timeoutMs);
+  try {
+    return await fetchFn(url, { signal: ctl.signal, redirect: "follow", headers });
+  } finally {
+    clearTimeout(timer);
   }
 }
 
@@ -38,26 +68,19 @@ export async function collectSource(
     return { ...base, error: "no feed URL configured" };
   }
   try {
-    const ctl = new AbortController();
-    const timer = setTimeout(() => ctl.abort(), timeoutMs);
-    try {
-      const res = await fetchFn(source.feed, {
-        signal: ctl.signal,
-        redirect: "follow",
-        headers: { "user-agent": USER_AGENT, accept: "application/rss+xml, application/atom+xml, application/xml, text/xml, */*" },
-      });
-      if (!res.ok) {
-        return { ...base, error: `HTTP ${res.status} ${res.statusText}`.trim() };
-      }
-      const body = await res.text();
-      if (!body.includes("<")) {
-        return { ...base, error: "response is not XML" };
-      }
-      const items = parseFeed(body, source.id, nowIsoInstant());
-      return { id: source.id, ok: true, items };
-    } finally {
-      clearTimeout(timer);
+    let res = await fetchFeedResponse(fetchFn, source.feed, FEED_HEADERS, timeoutMs);
+    if (!res.ok && RETRYABLE_STATUSES.has(res.status)) {
+      res = await fetchFeedResponse(fetchFn, source.feed, BROWSER_HEADERS, timeoutMs);
     }
+    if (!res.ok) {
+      return { ...base, error: `HTTP ${res.status} ${res.statusText}`.trim() };
+    }
+    const body = await res.text();
+    if (!body.includes("<")) {
+      return { ...base, error: "response is not XML" };
+    }
+    const items = parseFeed(body, source.id, nowIsoInstant());
+    return { id: source.id, ok: true, items };
   } catch (e) {
     if (e instanceof XmlParseError) {
       return { ...base, error: `malformed XML: ${e.message}` };
