@@ -1,0 +1,38 @@
+{
+  "appearances": [
+    "2026-W49"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-04",
+    "effective": null,
+    "published": "2026-12-03",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "pending",
+  "id": "evt-what-s-new-with-the-oa-4b3e354b",
+  "merged_from": [],
+  "org_type": "publisher",
+  "organization": "OASPA",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "what-s-new-with-the-oa-4b3e354b",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OASPA",
+      "source_id": "oaspa",
+      "url": "https://www.oaspa.org/news/whats-new-with-the-oa-switchboard/"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "What’s new with the OA Switchboard?",
+  "topics": [
+    "infrastructure"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. OASPA title: \"What’s new with the OA Switchboard?\". OA Switchboard was founded by OASPA in 2020 as an independent, not-for-profit foundation and collaborative initiative for open infrastructure. We wanted to take this opportunity to share an update on its progress and what it can offer. At its heart, OA Switchboard is a collabora… (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from OASPA not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}
