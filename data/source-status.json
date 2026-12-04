@@ -1,98 +1,96 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-04",
   "entries": {
     "nsf": {
       "ok": true,
       "items": 15,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "anr": {
-      "ok": false,
+      "ok": true,
       "items": 0,
-      "last_checked": "2026-11-29",
-      "error": "HTTP 415 Unsupported Media Type"
+      "last_checked": "2026-12-04"
     },
     "ukri": {
       "ok": true,
       "items": 20,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "coar": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "doaj": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "fapesp": {
       "ok": true,
-      "items": 0,
-      "last_checked": "2026-11-29"
+      "items": 7,
+      "last_checked": "2026-12-04"
     },
     "scielo": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "sparc": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "dora": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "oaspa": {
-      "ok": false,
-      "items": 0,
-      "last_checked": "2026-11-29",
-      "error": "HTTP 415 Unsupported Media Type"
+      "ok": true,
+      "items": 8,
+      "last_checked": "2026-12-04"
     },
     "coalition-s": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "force11": {
       "ok": true,
       "items": 8,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "twas": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "eosc": {
       "ok": true,
       "items": 0,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "clacso": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "surf": {
       "ok": true,
       "items": 15,
-      "last_checked": "2026-11-29"
+      "last_checked": "2026-12-04"
     },
     "ardc": {
-      "ok": false,
+      "ok": true,
       "items": 0,
-      "last_checked": "2026-11-29",
-      "error": "HTTP 415 Unsupported Media Type"
+      "last_checked": "2026-12-04"
     },
     "eifl": {
-      "ok": true,
-      "items": 10,
-      "last_checked": "2026-11-29"
+      "ok": false,
+      "items": 0,
+      "last_checked": "2026-12-04",
+      "error": "network: fetch failed"
     }
   }
 }
