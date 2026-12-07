@@ -1,0 +1,39 @@
+{
+  "appearances": [
+    "2026-W49"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-04",
+    "effective": null,
+    "published": "2026-11-30",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "edited",
+  "id": "evt-the-story-behind-the-journal-encounters-8d42534c",
+  "merged_from": [],
+  "org_type": "infrastructure",
+  "organization": "DOAJ News",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "the-story-behind-the-journal-encounters-8d42534c",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "DOAJ News",
+      "source_id": "doaj",
+      "url": "https://blog.doaj.org/2026/11/30/the-story-behind-the-journal-encounters-in-translation/"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "The story behind the journal: Encounters in Translation",
+  "topics": [
+    "diamond-oa",
+    "multilingualism"
+  ],
+  "verified": true,
+  "what_changed": "DOAJ profiled Encounters in Translation, a biannual, Diamond open access journal on translation studies co-founded by Julie Boéri. Launched with its first issue in May 2024 and hosted on the French public incubator network Repères (Prairial platform, with a possible OpenEdition migration ahead), the journal charges no fees, runs on a team of about ten core editors, and treats multilingual knowledge as a commons. Its editorial team flags the limits of mainstream open platforms for non-Western languages such as Arabic, Urdu, Mapudungun, Naxi and Hebrew. The journal is a partner of the RESO-AURA consortium, supported by the French National Fund for Open Science (FNSO).",
+  "why_it_matters": "The interview is a concrete case of diamond OA working without APCs on publicly supported infrastructure, which is the model most policy debates now point to as the goal. It also documents a rarely voiced constraint: open publishing platforms still under-serve non-Western languages, so \"open\" can remain uneven in practice. Both threads feed directly into current diamond OA and multilingualism policy discussions in Europe and beyond."
+}

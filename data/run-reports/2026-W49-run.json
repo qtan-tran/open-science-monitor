@@ -1,0 +1,17 @@
+{
+  "week": "2026-W49",
+  "status": "ok",
+  "at": "2026-12-04T15:14:06.158Z",
+  "counts": {
+    "items": 2,
+    "candidates": 29,
+    "sources_checked": 18,
+    "sources_failed": 1
+  },
+  "failures": [
+    {
+      "id": "eifl",
+      "error": "network: fetch failed"
+    }
+  ]
+}

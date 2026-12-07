@@ -1,0 +1,38 @@
+{
+  "appearances": [
+    "2026-W49"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-04",
+    "effective": null,
+    "published": "2026-12-03",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "edited",
+  "id": "evt-what-s-new-with-the-oa-4b3e354b",
+  "merged_from": [],
+  "org_type": "publisher",
+  "organization": "OASPA",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "what-s-new-with-the-oa-4b3e354b",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "OASPA",
+      "source_id": "oaspa",
+      "url": "https://www.oaspa.org/news/whats-new-with-the-oa-switchboard/"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "What’s new with the OA Switchboard?",
+  "topics": [
+    "infrastructure"
+  ],
+  "verified": true,
+  "what_changed": "OASPA shared a progress update on the OA Switchboard, the not-for-profit open infrastructure foundation it established in 2020. The service exchanges standardized publication metadata between publishers, institutions, libraries and funders using persistent identifiers (DOI, ORCID, ROR), and now sends automated notifications on publication events. Adoption has grown to 55 publishers and 22 consortia (including Carnegie Mellon, CERN and UNSW); in 2026 the network passed 5 million messages covering roughly 700,000 unique DOIs. Plug-ins for OJS and Janeway extend reach into journal platforms, retraction notifications are operational with 17 publishers, and pilots continue for funders and OA books.",
+  "why_it_matters": "The item shows shared PID-based metadata infrastructure quietly becoming routine plumbing for open access: consortium-wide onboarding means institutions and funders increasingly receive machine-readable publication and retraction signals without bespoke integrations. For the monitor's readers, the growth figures are a useful barometer of how far the non-APC backbone of OA has industrialized, and where gaps remain (books, funders)."
+}
