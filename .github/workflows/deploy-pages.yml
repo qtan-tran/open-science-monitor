@@ -89,19 +89,22 @@ jobs:
           set -eu
           git config user.name "open-science-monitor[bot]"
           git config user.email "actions@github.com"
-          git fetch --prune origin
-          shopt -s nullglob
+          # actions/checkout narrows the fetch refspec to main, so query the
+          # remote's branch list directly instead of globbing remote-tracking
+          # refs.
           found=0
-          for ref in refs/remotes/origin/issue/*; do
+          for name in $(git ls-remote --heads origin | awk '$2 ~ /^refs\/heads\/issue\// { sub(/^refs\/heads\//, "", $2); print $2 }'); do
             found=1
-            name="${ref#refs/remotes/origin/}"
             delete=0
-            if git merge-base --is-ancestor "$ref" origin/main 2>/dev/null; then
-              delete=1
-              echo "$name is an ancestor of main"
-            elif gh pr list --head "$name" --state merged --json number --jq 'length' | grep -q '^1$'; then
+            if gh pr list --head "$name" --state merged --json number --jq 'length' | grep -q '^1$'; then
               delete=1
               echo "$name has a merged pull request"
+            else
+              git fetch origin "$name"
+              if git merge-base --is-ancestor FETCH_HEAD origin/main 2>/dev/null; then
+                delete=1
+                echo "$name is fully merged into main"
+              fi
             fi
             if [ "$delete" = "1" ]; then
               echo "Deleting branch: $name"
