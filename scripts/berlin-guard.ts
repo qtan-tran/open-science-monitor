@@ -7,34 +7,32 @@
 //
 // GitHub routinely delays scheduled runs by minutes to hours, so a run that
 // fires late should still do its work: the pipeline is idempotent per week,
-// and the guard skips only when this week's issue branch already exists
-// (checked via `git ls-remote`, which works because the workflow checks out
-// the repository before this step). Result: run=true exactly once per ISO
-// week unless the earlier attempt failed before creating the branch, in
-// which case the late slot acts as a retry.
+// and the guard skips only when this week's issue dataset already exists
+// (the pipeline commits directly to main, so a present data/issues/<week>.json
+// means the run already happened). Result: run=true exactly once per ISO
+// week unless the earlier attempt failed before committing, in which case
+// the late slot acts as a retry.
 //
 // Usage in a workflow step:
 //   - id: guard
 //     run: node scripts/berlin-guard.ts >> "$GITHUB_OUTPUT"
 // Subsequent steps: if: github.event_name == 'workflow_dispatch' || steps.guard.outputs.run == 'true'
 
-import { execFileSync } from "node:child_process";
+import * as fs from "node:fs";
+import * as path from "node:path";
+import { fileURLToPath } from "node:url";
 
 import { isFridayBerlinRunSlot, isWithinBerlinRunWeek, isoWeekIdOf } from "../shared/iso-week.ts";
 
 const now = new Date();
 let run = "false";
 if (isFridayBerlinRunSlot(now) || isWithinBerlinRunWeek(now)) {
-  let branchExists = false;
-  try {
-    const out = execFileSync("git", ["ls-remote", "--heads", "origin", `issue/${isoWeekIdOf(now)}`], {
-      encoding: "utf8",
-    });
-    branchExists = out.trim().length > 0;
-  } catch {
-    branchExists = false; // no git/remote available: fall back to running
-  }
-  run = branchExists ? "false" : "true";
-  if (branchExists) console.log(`issue/${isoWeekIdOf(now)} already exists; skipping`);
+  const week = isoWeekIdOf(now);
+  // The workflow checks out main before this step, so the working tree IS
+  // main: the issue dataset file being present means this week already ran.
+  const issueFile = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "data", "issues", `${week}.json`);
+  const issueExists = fs.existsSync(issueFile);
+  run = issueExists ? "false" : "true";
+  if (issueExists) console.log(`data/issues/${week}.json already exists; skipping`);
 }
 console.log(`run=${run}`);

@@ -17,9 +17,10 @@
 //   5. Write event records (stable IDs; re-runs update, never duplicate),
 //      the issue dataset, and render index.md / index.html / substack.md
 //      from the SAME validated dataset.
-//   6. In GitHub Actions: open or update one pull request per week
-//      (branch issue/<week>). Locally: print the summary and write the
-//      PR body to data/run-reports/<week>-pr-body.md.
+//   6. In GitHub Actions: commit directly to main (no per-week branch, no
+//      PR; the issue stays "draft" until the editorial review publishes it).
+//      Locally: print the summary and write the run report to
+//      data/run-reports/<week>-report.md.
 
 import * as fs from "node:fs";
 import * as path from "node:path";
@@ -63,7 +64,7 @@ function writeText(file: string, text: string): void {
   fs.writeFileSync(file, text, "utf8");
 }
 
-export function buildPrBody(
+export function buildRunReportBody(
   issue: Issue,
   events: Event[],
   optionCount: number,
@@ -87,10 +88,10 @@ export function buildPrBody(
   lines.push(`- [ ] Verify each item against its linked source`);
   lines.push(`- [ ] Replace auto-stub "What changed" / "Why it matters" text (unedited items say "Pending editorial review")`);
   lines.push(`- [ ] Set \`editorial_status: "edited"\`, write summary/signal, set details (dates, topics, policy links)`);
-  lines.push(`- [ ] Merge this PR to publish the issue to the website`);
+  lines.push(`- [ ] Set \`status: "published"\` and push to main; the website redeploys automatically`);
   lines.push("");
   lines.push(`**Outputs** (regenerated from the same dataset on every run):`);
-  const base = gitHubBase ? `${gitHubBase}/blob/issue%2F${issue.id}` : null;
+  const base = gitHubBase ? `${gitHubBase}/blob/main` : null;
   const files: [string, string][] = [
     [`issues/${issue.id}/index.md`, "Markdown"],
     [`issues/${issue.id}/index.html`, "HTML (standalone)`"],
@@ -338,7 +339,7 @@ async function main(): Promise<void> {
     process.exit(0);
   }
 
-  // In Actions, switch to the per-week branch BEFORE writing files.
+  // In Actions, fast-forward to the latest main BEFORE writing files.
   const inCi = process.env.GITHUB_ACTIONS === "true" && !!repository;
   if (inCi) {
     gitPrepare({ root, week });
@@ -369,8 +370,8 @@ async function main(): Promise<void> {
   }
   writeJson(statusFile, status);
 
-  const prBody = buildPrBody(issue, sortedEvents, inWindow.length, gitHubBase);
-  writeText(path.join(root, "data", "run-reports", `${week}-pr-body.md`), prBody);
+  const reportBody = buildRunReportBody(issue, sortedEvents, inWindow.length, gitHubBase);
+  writeText(path.join(root, "data", "run-reports", `${week}-report.md`), reportBody);
   writeJson(path.join(root, "data", "run-reports", `${week}-run.json`), { week, status: "ok", at: nowIsoInstant(now), counts: issue.counts, failures });
 
   if (inCi) {

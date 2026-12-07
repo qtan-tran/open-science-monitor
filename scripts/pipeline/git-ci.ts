@@ -1,14 +1,20 @@
-// Git + gh operations used ONLY inside GitHub Actions (weekly workflow).
+// Git operations used ONLY inside GitHub Actions (weekly workflow).
 // Locally the pipeline writes files and prints a summary; it skips this
 // module entirely.
 //
+// The pipeline commits DIRECTLY to main: no per-week branch, no pull
+// request. This is safe because the issue dataset keeps status "draft"
+// until the editorial review publishes it (the website shows a draft
+// badge), and the run is idempotent per ISO week. A push made with the
+// Actions GITHUB_TOKEN does not trigger `on: push` workflows, so the
+// weekly workflow triggers ci.yml and deploy-pages.yml explicitly
+// (gh workflow run) after this module pushes.
+//
 // Phases:
-//   gitPrepare()  - switch to the per-week branch BEFORE writing files
-//   gitFinalize() - commit, push, open/update the weekly PR AFTER writing
+//   gitPrepare()  - fast-forward main BEFORE writing files
+//   gitFinalize() - commit and push to main AFTER writing files
 
 import { execFileSync } from "node:child_process";
-import * as fs from "node:fs";
-import * as path from "node:path";
 
 function git(args: string[], opts: { cwd: string; allowFail?: boolean }): string {
   try {
@@ -20,31 +26,25 @@ function git(args: string[], opts: { cwd: string; allowFail?: boolean }): string
   }
 }
 
-function gh(args: string[], opts: { cwd: string }): string {
-  return execFileSync("gh", args, { cwd: opts.cwd, encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] }).trim();
-}
-
 export interface GitCiOptions {
   root: string;
   week: string;
 }
 
-function baseBranch(): string {
+function mainBranch(): string {
   if (process.env.GITHUB_REF_TYPE === "branch" && process.env.GITHUB_REF_NAME) {
     return process.env.GITHUB_REF_NAME;
   }
   return "main";
 }
 
-function branchName(week: string): string {
-  return `issue/${week}`;
-}
-
-/** Switch the working tree to the per-week branch (creating it if needed).
- *  Must run BEFORE the pipeline writes any files. Idempotent. */
-export function gitPrepare({ root, week }: GitCiOptions): void {
-  const branch = branchName(week);
-  const base = baseBranch();
+/** Ensure the working tree is the latest main BEFORE the pipeline writes
+ *  files, so a commit never lands on a stale checkout. Idempotent.
+ *  actions/checkout can leave HEAD detached, so pin the local branch to
+ *  origin/main explicitly; this runs before any pipeline write, so nothing
+ *  local can be lost. */
+export function gitPrepare({ root }: GitCiOptions): void {
+  const base = mainBranch();
 
   if (!git(["config", "user.email"], { cwd: root, allowFail: true })) {
     git(["config", "user.email", "actions@github.com"], { cwd: root });
@@ -53,52 +53,25 @@ export function gitPrepare({ root, week }: GitCiOptions): void {
     git(["config", "user.name", "open-science-monitor[bot]"], { cwd: root });
   }
 
-  const remoteBranch = git(["ls-remote", "--heads", "origin", branch], { cwd: root, allowFail: true });
-  if (remoteBranch) {
-    git(["fetch", "origin", branch], { cwd: root });
-    git(["switch", branch], { cwd: root });
-    git(["merge", "--no-edit", `origin/${base}`], { cwd: root, allowFail: true }); // best effort; week files are disjoint
-  } else {
-    git(["switch", "-C", branch], { cwd: root });
-  }
+  git(["fetch", "origin", base], { cwd: root });
+  git(["checkout", "-B", base, `origin/${base}`], { cwd: root });
 }
 
-/** Commit the pipeline's writes, push, and open/update the weekly draft PR.
- *  Must run AFTER files are written. Re-runs reuse the branch and PR. */
+/** Commit the pipeline's writes and push them to main. Must run AFTER
+ *  files are written. Re-runs of the same week simply add another commit;
+ *  the pipeline is idempotent, so repeated commits are harmless. */
 export function gitFinalize({ root, week }: GitCiOptions): void {
-  const branch = branchName(week);
+  const base = mainBranch();
   git(["add", "-A"], { cwd: root });
   if (git(["status", "--porcelain"], { cwd: root }) === "") {
     console.log("No changes to commit for this run.");
-  } else {
-    git(["commit", "-m", `issue(${week}): weekly run`], { cwd: root });
-    git(["push", "-u", "origin", branch], { cwd: root });
-  }
-
-  const prBodyPath = path.join(root, "data", "run-reports", `${week}-pr-body.md`);
-  if (!fs.existsSync(prBodyPath)) {
-    console.log("PR body missing; nothing to update on the PR.");
     return;
   }
-  const title = `Issue ${week}: weekly Open Access / Open Science briefing`;
-  const existing = gh(
-    ["pr", "list", "--head", branch, "--state", "open", "--json", "number", "--jq", ".[0].number"],
-    { cwd: root },
-  );
-  if (existing) {
-    gh(["pr", "edit", existing, "--body-file", prBodyPath, "--title", title], { cwd: root });
-    console.log(`Updated PR #${existing} for ${branch}.`);
-  } else {
-    gh(
-      [
-        "pr", "create", "--draft",
-        "--base", baseBranch(),
-        "--head", branch,
-        "--title", title,
-        "--body-file", prBodyPath,
-      ],
-      { cwd: root },
-    );
-    console.log(`Opened draft PR for ${branch}.`);
-  }
+  git(["commit", "-m", `issue(${week}): weekly run`], { cwd: root });
+  // Main may have moved during collection (a human push, an editorial
+  // edit); rebase onto it before pushing. Best effort: if the rebase fails,
+  // push the plain commit and let the conflict surface in the next step.
+  git(["pull", "--rebase", "--autostash", "origin", base], { cwd: root, allowFail: true });
+  git(["push", "origin", `HEAD:refs/heads/${base}`], { cwd: root });
+  console.log(`Pushed the ${week} run to ${base}.`);
 }

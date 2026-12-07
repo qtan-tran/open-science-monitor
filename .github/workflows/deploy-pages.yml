@@ -7,6 +7,10 @@
 # The legacy "Deploy from a branch" mode serves a Jekyll default site instead
 # of this build. Optional per-deploy approval gate at any time:
 #   Settings -> Environments -> github-pages -> Required reviewers.
+#
+# Also triggered by the weekly pipeline (gh workflow run), whose push to
+# main uses the Actions GITHUB_TOKEN and therefore does not fire `on: push`.
+# The cleanup-branches job afterwards keeps the branch list at just "main".
 
 name: deploy-pages
 
@@ -61,3 +65,49 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # The weekly pipeline commits directly to main (no per-week branches
+  # anymore), so any leftover issue/* branch is history: delete it once it
+  # is safely merged (its PR is merged, or git can see it is an ancestor
+  # of main). Keeps the branch list at just "main".
+  cleanup-branches:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Delete merged issue/* branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git config user.name "open-science-monitor[bot]"
+          git config user.email "actions@github.com"
+          git fetch --prune origin
+          shopt -s nullglob
+          found=0
+          for ref in refs/remotes/origin/issue/*; do
+            found=1
+            name="${ref#refs/remotes/origin/}"
+            delete=0
+            if git merge-base --is-ancestor "$ref" origin/main 2>/dev/null; then
+              delete=1
+              echo "$name is an ancestor of main"
+            elif gh pr list --head "$name" --state merged --json number --jq 'length' | grep -q '^1$'; then
+              delete=1
+              echo "$name has a merged pull request"
+            fi
+            if [ "$delete" = "1" ]; then
+              echo "Deleting branch: $name"
+              git push origin --delete "$name"
+            else
+              echo "Keeping unmerged branch: $name"
+            fi
+          done
+          if [ "$found" = "0" ]; then echo "No issue/* branches; nothing to clean."; fi

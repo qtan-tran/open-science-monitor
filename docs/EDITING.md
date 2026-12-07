@@ -1,6 +1,6 @@
 # Editorial guide: from run to published issue
 
-This document is for whoever reviews the weekly PR and turns machine-collected
+This document is for whoever reviews the weekly run and turns machine-collected
 candidates into published items. The pipeline never invents facts; an editor's
 job is to verify, contextualize and cut.
 
@@ -20,7 +20,8 @@ must equal what the renderer produces from the data).
 ## Fast editorial review checklist (per candidate)
 
 1. **Open the source link.** If the link is dead or does not say what the title
-   claims, drop the item and record why in the PR conversation.
+   claims, drop the item and record why (e.g. in the run report notes or the
+   commit message).
 2. **Check the date fields** reflect reality:
    - `dates.published` — when the document/announcement was published
    - `dates.updated` — a material revision date (not the feed's re-serialisation)
@@ -50,7 +51,7 @@ must equal what the renderer produces from the data).
 ## What may never happen
 
 - Publishing an item whose every link has not been opened.
-- Keeping machine-stub text ("Pending editorial review") in a merged PR.
+- Keeping machine-stub text ("Pending editorial review") in a published issue.
 - Inventing dates, deadlines or milestones that no source states.
 - Presenting counts as a measure of a country's or region's OA/OS "activity".
   Counts describe items recorded within the monitored source list, full stop.
@@ -83,7 +84,8 @@ model name is stored on the event (`llm_suggestions.model`) so drafts stay trace
 ## After the first live week
 
 - The sample weeks keep `"sample": true` and stay in the archive, clearly
-  marked. Live issues have `status: "draft"` until the PR is merged; after
+  marked. Live issues have `status: "draft"` until the editorial review sets
+  `status: "published"` and pushes to main; after
   that they are the published record.
 - `data/source-status.json` reflects the last real collection run; the Sources
   page shows it with its date, not as a freshness guarantee.

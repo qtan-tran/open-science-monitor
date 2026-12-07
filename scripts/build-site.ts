@@ -192,7 +192,7 @@ function milestoneLine(m: Policy["milestones"][number]): string {
 
 function pageLatest(cfg: ReturnType<typeof loadSiteConfig>, data: SiteData): string {
   const issue = data.issues.at(-1);
-  const none = `<section><p>No issues yet. The weekly pipeline (Fridays 08:30 Europe/Berlin) will open a pull request with the first briefing.</p></section>`;
+  const none = `<section><p>No issues yet. The weekly pipeline (Fridays 08:30 Europe/Berlin) will commit the first briefing to main.</p></section>`;
   if (!issue) return layout(cfg, { title: "Latest issue", description: cfg.site.description, active: "/", content: none });
   const evs = findIssuesEvents(issue, data.events);
   const cards = evs.map((ev, i) => eventCard(ev, { week: issue.id, repoUrl: cfg.site.repo_url })).join("\n");

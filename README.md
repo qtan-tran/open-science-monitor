@@ -16,12 +16,12 @@ A monitoring hub for **Open Access (OA)** and **Open Science (OS)** policy devel
 | `config/site.yml` | Site metadata and the editorial counts disclaimer. |
 | `schemas/*.schema.json` | JSON Schema (draft-07 subset) for sources, events, policies and issues. |
 | `shared/` | Taxonomies and types, ISO-week/Berlin-time helpers, the schema validator, filter serialization. |
-| `scripts/pipeline/` | Collect, normalize, dedupe, score, (optional) LLM assist, render, git/PR integration. |
+| `scripts/pipeline/` | Collect, normalize, dedupe, score, (optional) LLM assist, render, git integration (direct commit to main). |
 | `scripts/run-issue.ts` | The weekly pipeline CLI. |
 | `scripts/build-site.ts` | Static site generator (no dependencies). |
 | `data/events/`, `data/policies/`, `data/issues/` | Durable records with stable IDs: developments, policies/initiatives, weekly issues. |
 | `issues/<week>/` | Rendered weekly outputs: `index.md`, `index.html`, `substack.md` (editorial draft for your Substack newsletter). |
-| `data/run-reports/` | Per-run reports and the PR body text. |
+| `data/run-reports/` | Per-run reports and the weekly run-report text. |
 | `site/`, `dist/` | Site assets and the built website. |
 | `tests/` | Unit + end-to-end test suite (plain `node --test`, no test framework). |
 
@@ -34,7 +34,7 @@ The whole project runs on plain **Node.js 22** (`npm install` is never needed an
 Requirements:
 
 - Node.js ≥ 22.18 (`.nvmrc`: 22)
-- `git` and GitHub CLI (`gh`) only inside GitHub Actions for PR automation
+- `git` and GitHub CLI (`gh`) only inside GitHub Actions (committing runs to main and triggering the deploy)
 
 ## Website pages
 
@@ -84,26 +84,26 @@ Every run:
 3. Merges duplicate coverage (canonical URL identity, normalized titles, fuzzy title similarity) keeping the primary source plus additional valuable sources.
 4. Applies a relevance gate; relevant items become **candidates with pending editorial status** and auto-stub paragraphs that must be replaced by an editor.
 5. Validates everything against the schemas, then writes `data/issues/<week>.json`, `issues/<week>/{index.md,index.html,substack.md}`, `data/events/…`, `data/source-status.json` and `data/run-reports/<week>-*` from that one dataset.
-6. Idempotent by construction: stable IDs mean a re-run of the same week updates files, it never duplicates events or PRs.
+6. Idempotent by construction: stable IDs mean a re-run of the same week updates files, it never duplicates events or issues.
 
 Guard rails:
 
-- Per-source failures are recorded in the run report (and the PR body), never hidden.
+- Per-source failures are recorded in the run report, never hidden.
 - If **fewer than half** of the feeds succeed, the run exits `1` with a `failed-collection` report instead of creating a deceptively thin issue.
 - A week with nothing worth publishing is honestly rendered as a quiet week, with the number of sources actually checked.
 - Optional LLM assist (`LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL` secrets) only suggests classification and draft paragraphs. Without the secret the pipeline works unchanged; items just stay pending. Datasets always keep enough source material to verify every claim.
 
 ### GitHub Action schedule
 
-`.github/workflows/weekly-issue.yml` runs two cron slots (`30 6` and `30 7` UTC on Fridays); `scripts/berlin-guard.ts` picks the one that is actually 08:30 Europe/Berlin under the current CET/CEST rule, so it never double-fires or shifts an hour. GitHub can delay scheduled runs by minutes to hours; a delayed run still proceeds (the pipeline is idempotent per week) unless this week's `issue/<week>` branch already exists, so a late cron does not silently skip the week. `workflow_dispatch` with a `week` input bypasses the guard for manual or catch-up runs.
+`.github/workflows/weekly-issue.yml` runs two cron slots (`30 6` and `30 7` UTC on Fridays); `scripts/berlin-guard.ts` picks the one that is actually 08:30 Europe/Berlin under the current CET/CEST rule, so it never double-fires or shifts an hour. GitHub can delay scheduled runs by minutes to hours; a delayed run still proceeds (the pipeline is idempotent per week) unless this week's `data/issues/<week>.json` already exists, so a late cron does not silently skip the week. `workflow_dispatch` with a `week` input bypasses the guard for manual or catch-up runs.
 
-## Reviewing the weekly PR
+## Reviewing the weekly run
 
-1. Every Friday (or after a manual dispatch) the action pushes the branch `issue/<week>` and opens/updates **one PR** per week.
-2. Read the PR body: item count, window, sources checked vs failed, the editorial checklist.
-3. Open `issues/<week>/index.md` (or the diff of `data/issues/<week>.json`) and verify each item against its source link. Replace the auto-stub "What changed" / "Why it matters" paragraphs, set `editorial_status: "edited"`, add topics/dates/policy links where applicable. Editorial rules: [docs/EDITING.md](docs/EDITING.md).
-4. Re-render after edits: `node scripts/render-issue-outputs.ts`
-5. Merge the PR.
+There are no per-week branches or pull requests: every Friday (or after a manual dispatch) the pipeline commits the week directly to `main` and triggers CI + the Pages deploy itself. The issue dataset keeps `status: "draft"` until it is reviewed, so the site shows a draft badge in the meantime.
+
+1. Read the run report `data/run-reports/<week>-report.md`: item count, window, sources checked vs failed, the editorial checklist.
+2. Open `issues/<week>/index.md` (or `data/issues/<week>.json`) and verify each item against its source link. Replace the auto-stub "What changed" / "Why it matters" paragraphs, set `editorial_status: "edited"`, add topics/dates/policy links where applicable. Editorial rules: [docs/EDITING.md](docs/EDITING.md).
+3. Write the summary and signal, set `status: "published"` and `headline_event`, re-render (`node scripts/render-issue-outputs.ts`), and push to `main`. The site redeploys automatically.
 
 ## Getting the Substack draft
 
@@ -137,7 +137,7 @@ Ran and green locally (Node 22.20, 48/48 `node --test`):
 - JSON Schema validator + the full committed data tree
 - end-to-end pipeline on a local fixture server: normal week, cross-feed merge, discovered-only item, failed sources in the report, same-week re-run determinism, honest quiet week, backfill horizon from the last published cutoff, widespread failure exit code, all output formats, URL filter round-trip, site build
 
-Verifiable only on GitHub after the first push: the cron schedule firing on Friday 08:30 Europe/Berlin (first live slot: **2026-W47, Friday 2026-11-20**), branch/PR creation via `git`/`gh`, and the Pages deploy. Run `weekly-issue` via `workflow_dispatch` once to confirm.
+Verifiable only on GitHub after the first push: the cron schedule firing on Friday 08:30 Europe/Berlin (first live slot: **2026-W47, Friday 2026-11-20**), the direct commit to `main` via `git`, and the Pages deploy. Run `weekly-issue` via `workflow_dispatch` once to confirm.
 
 ## Extensibility (reserved, not built yet)
 

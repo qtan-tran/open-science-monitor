@@ -6,13 +6,18 @@
 #   - "30 7 * * 5" UTC is 08:30 Berlin during CET  (late Oct .. late Mar)
 # scripts/berlin-guard.ts checks the actual Berlin wall clock: the slot that
 # is 08:30 Europe/Berlin runs the pipeline; the other exits cleanly. A slot
-# delayed by GitHub still runs unless this week's issue/<week> branch already
-# exists (the pipeline is idempotent), so a late cron does not skip the week.
-# workflow_dispatch bypasses the guard for manual or catch-up runs.
+# delayed by GitHub still runs unless this week's data/issues/<week>.json
+# already exists (the pipeline is idempotent), so a late cron does not skip
+# the week. workflow_dispatch bypasses the guard for manual or catch-up runs.
 #
-# Outputs: one branch issue/<ISO-week> + one update-or-open PR per week
-# (created by scripts/pipeline/git-ci.ts). Merging the PR publishes the issue
-# to the website (deploy-pages.yml picks up main).
+# Outputs: ONE COMMIT on main per week (no branch, no pull request; created
+# by scripts/pipeline/git-ci.ts). The issue dataset stays status "draft"
+# until the editorial review publishes it, so the site shows the draft
+# badge in the meantime.
+#
+# A push made with the Actions GITHUB_TOKEN does NOT trigger `on: push`
+# workflows, so this workflow explicitly runs ci.yml and deploy-pages.yml
+# after the pipeline pushes.
 
 name: weekly-issue
 
@@ -29,7 +34,7 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
+  actions: write
 
 concurrency:
   group: weekly-issue
@@ -40,7 +45,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # Full history: gitPrepare fast-forwards to the latest main before
+      # the pipeline writes, and gitFinalize rebases if main moved during
+      # collection.
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@v5
         with:
@@ -92,7 +102,18 @@ jobs:
         run: node scripts/run-issue.ts --week ${{ steps.week.outputs.week }}
 
       # On success the pipeline has committed data/issues/<week>.json,
-      # issues/<week>/{index.md,index.html,substack.md}, event records and the
-      # PR body report to the issue/<week> branch, and opened/updated the PR.
-      # A broad fetch failure exits 1 here on purpose: no issue is created
-      # that would look thoroughly checked when it was not.
+      # issues/<week>/{index.md,index.html,substack.md}, event records and
+      # the run report directly to main. Because a GITHUB_TOKEN push does
+      # not fire `on: push` workflows, kick the CI and the Pages deploy
+      # explicitly.
+      - name: Trigger CI and the website deploy
+        if: github.event_name != 'schedule' || steps.guard.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run ci.yml
+          gh workflow run deploy-pages.yml
+          echo "CI and deploy-pages triggered."
+
+      # A broad fetch failure exits 1 before this point on purpose: no issue
+      # is created that would look thoroughly checked when it was not.

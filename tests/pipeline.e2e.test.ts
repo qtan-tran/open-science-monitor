@@ -23,7 +23,7 @@ const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..
 const WEEK = "2026-W47";
 
 // The pipeline switches into "Actions mode" when the CI environment variables
-// are present (per-week git branch + PR handling). These tests exercise the
+// are present (direct commit to main). These tests exercise the
 // file pipeline against a synthetic root, so the children must never see the
 // CI markers: on a GitHub Actions runner the test process itself inherits
 // GITHUB_ACTIONS/GITHUB_REPOSITORY, and without scrubbing, run-issue would
@@ -295,10 +295,10 @@ test("a normal weekly run collects, merges, labels and writes every format", asy
   const substack = fs.readFileSync(path.join(root, "issues", WEEK, "substack.md"), "utf8");
   assert.ok(substack.includes("https://example.org/consultation-rd"), "substack draft links sources");
 
-  // PR body report lists failures and outputs.
-  const prBody = fs.readFileSync(path.join(root, "data", "run-reports", `${WEEK}-pr-body.md`), "utf8");
-  assert.ok(prBody.includes("Failed sources"), "PR report names failed sources");
-  assert.ok(prBody.includes("broken-src") && prBody.includes("mal-src"));
+  // Run report lists failures and outputs.
+  const reportBody = fs.readFileSync(path.join(root, "data", "run-reports", `${WEEK}-report.md`), "utf8");
+  assert.ok(reportBody.includes("Failed sources"), "run report names failed sources");
+  assert.ok(reportBody.includes("broken-src") && reportBody.includes("mal-src"));
 
   // Source status recorded "what this run actually checked".
   const statusFile = readJson(path.join(root, "data", "source-status.json")) as {

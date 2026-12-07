@@ -67,7 +67,7 @@ export function renderIssueMarkdown(
     issue.status === "sample"
       ? "SAMPLE ISSUE — pre-seeded demo data, not from the live pipeline."
       : issue.status === "draft"
-        ? "Draft issue — pending editorial review. Merge the issue PR to publish."
+        ? "Draft issue — pending editorial review. Publishes when the review sets status to \"published\"."
         : "Published.";
   lines.push(`# ${opts.siteName} — ${issue.id} (${dateRangeOf(issue.week_start)})`);
   lines.push("");
