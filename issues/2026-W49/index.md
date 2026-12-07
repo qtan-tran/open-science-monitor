@@ -1,34 +1,38 @@
 # Open Science Monitor — 2026-W49 (30 November 2026 – 4 December 2026)
 
-> Draft issue — pending editorial review. Merge the issue PR to publish. Generated 2026-12-04T15:14:06.158Z. 2 item(s) recorded within the monitored source list. Source failures and coverage notes: see run report in `data/issues/2026-W49.json`.
+> Published. Generated 2026-12-04T15:14:06.158Z. 2 item(s) recorded within the monitored source list. Source failures and coverage notes: see run report in `data/issues/2026-W49.json`.
 
-2 item(s) cleared the relevance gate. Editorial review pending.
+A thin week: OASPA shared a progress update on the OA Switchboard's PID-based metadata exchange between publishers, institutions and funders, and DOAJ profiled Encounters in Translation, a Diamond OA, multilingual journal running without fees on community support and public infrastructure.
+
+## Overall signal
+
+Both items are about the non-APC backbone of open access: shared infrastructure for metadata, and publicly supported platforms that diamond journals can live on.
 
 ## 1. The story behind the journal: Encounters in Translation
 
-**DOAJ News** — new · Global · topics: oa-policy, diamond-oa, multilingualism · announcement · unverified
+**DOAJ News** — new · Global · topics: diamond-oa, multilingualism · announcement
 
 Published: 2026-11-30 · Recorded: 2026-12-04
 
 Sources: [DOAJ News](https://blog.doaj.org/2026/11/30/the-story-behind-the-journal-encounters-in-translation/) (primary)
 
-**What changed:** Pending editorial review. DOAJ News title: "The story behind the journal: Encounters in Translation". Encounters in Translation is a biannual, Diamond open access journal with a transdisciplinary focus on translation. Co-founding Editor and Director of Publication Julie Boéri discusses the journal’s community-supported, multilingual approach to research that actively challenges… (Auto-stub; verify against the source before publishing.)
+**What changed:** DOAJ profiled Encounters in Translation, a biannual, Diamond open access journal on translation studies co-founded by Julie Boéri. Launched with its first issue in May 2024 and hosted on the French public incubator network Repères (Prairial platform, with a possible OpenEdition migration ahead), the journal charges no fees, runs on a team of about ten core editors, and treats multilingual knowledge as a commons. Its editorial team flags the limits of mainstream open platforms for non-Western languages such as Arabic, Urdu, Mapudungun, Naxi and Hebrew. The journal is a partner of the RESO-AURA consortium, supported by the French National Fund for Open Science (FNSO).
 
-**Why it matters:** Pending editorial review. Editorial relevance from DOAJ News not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** The interview is a concrete case of diamond OA working without APCs on publicly supported infrastructure, which is the model most policy debates now point to as the goal. It also documents a rarely voiced constraint: open publishing platforms still under-serve non-Western languages, so "open" can remain uneven in practice. Both threads feed directly into current diamond OA and multilingualism policy discussions in Europe and beyond.
 
 Event ID: `evt-the-story-behind-the-journal-encounters-8d42534c`
 
 ## 2. What’s new with the OA Switchboard?
 
-**OASPA** — new · Global · topics: infrastructure · announcement · unverified
+**OASPA** — new · Global · topics: infrastructure · announcement
 
 Published: 2026-12-03 · Recorded: 2026-12-04
 
 Sources: [OASPA](https://www.oaspa.org/news/whats-new-with-the-oa-switchboard/) (primary)
 
-**What changed:** Pending editorial review. OASPA title: "What’s new with the OA Switchboard?". OA Switchboard was founded by OASPA in 2020 as an independent, not-for-profit foundation and collaborative initiative for open infrastructure. We wanted to take this opportunity to share an update on its progress and what it can offer. At its heart, OA Switchboard is a collabora… (Auto-stub; verify against the source before publishing.)
+**What changed:** OASPA shared a progress update on the OA Switchboard, the not-for-profit open infrastructure foundation it established in 2020. The service exchanges standardized publication metadata between publishers, institutions, libraries and funders using persistent identifiers (DOI, ORCID, ROR), and now sends automated notifications on publication events. Adoption has grown to 55 publishers and 22 consortia (including Carnegie Mellon, CERN and UNSW); in 2026 the network passed 5 million messages covering roughly 700,000 unique DOIs. Plug-ins for OJS and Janeway extend reach into journal platforms, retraction notifications are operational with 17 publishers, and pilots continue for funders and OA books.
 
-**Why it matters:** Pending editorial review. Editorial relevance from OASPA not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** The item shows shared PID-based metadata infrastructure quietly becoming routine plumbing for open access: consortium-wide onboarding means institutions and funders increasingly receive machine-readable publication and retraction signals without bespoke integrations. For the monitor's readers, the growth figures are a useful barometer of how far the non-APC backbone of OA has industrialized, and where gaps remain (books, funders).
 
 Event ID: `evt-what-s-new-with-the-oa-4b3e354b`
 

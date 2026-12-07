@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-what-s-new-with-the-oa-4b3e354b",
   "merged_from": [],
   "org_type": "publisher",
@@ -32,7 +32,7 @@
   "topics": [
     "infrastructure"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. OASPA title: \"What’s new with the OA Switchboard?\". OA Switchboard was founded by OASPA in 2020 as an independent, not-for-profit foundation and collaborative initiative for open infrastructure. We wanted to take this opportunity to share an update on its progress and what it can offer. At its heart, OA Switchboard is a collabora… (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from OASPA not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "OASPA shared a progress update on the OA Switchboard, the not-for-profit open infrastructure foundation it established in 2020. The service exchanges standardized publication metadata between publishers, institutions, libraries and funders using persistent identifiers (DOI, ORCID, ROR), and now sends automated notifications on publication events. Adoption has grown to 55 publishers and 22 consortia (including Carnegie Mellon, CERN and UNSW); in 2026 the network passed 5 million messages covering roughly 700,000 unique DOIs. Plug-ins for OJS and Janeway extend reach into journal platforms, retraction notifications are operational with 17 publishers, and pilots continue for funders and OA books.",
+  "why_it_matters": "The item shows shared PID-based metadata infrastructure quietly becoming routine plumbing for open access: consortium-wide onboarding means institutions and funders increasingly receive machine-readable publication and retraction signals without bespoke integrations. For the monitor's readers, the growth figures are a useful barometer of how far the non-APC backbone of OA has industrialized, and where gaps remain (books, funders)."
 }
