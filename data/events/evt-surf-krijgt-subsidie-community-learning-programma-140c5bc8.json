@@ -1,0 +1,39 @@
+{
+  "appearances": [
+    "2026-W50"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-11",
+    "effective": null,
+    "published": "2026-12-08",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "pending",
+  "id": "evt-surf-krijgt-subsidie-community-learning-programma-140c5bc8",
+  "merged_from": [],
+  "org_type": "infrastructure",
+  "organization": "SURF (Netherlands)",
+  "policy_id": null,
+  "region": "Europe",
+  "slug": "surf-krijgt-subsidie-community-learning-programma-140c5bc8",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "SURF (Netherlands)",
+      "source_id": "surf",
+      "url": "https://www.surf.nl/nieuws/surf-krijgt-subsidie-community-learning-programma-voor-verduurzaming-open-science"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "SURF krijgt subsidie community learning programma voor verduurzaming open science infrastructuur",
+  "topics": [
+    "oa-policy",
+    "infrastructure"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. SURF (Netherlands) title: \"SURF krijgt subsidie community learning programma voor verduurzaming open science infrastructuur\". Voor de ontwikkeling van een nieuw community learning programma krijgt SURF subsidie van Open Science NL. Het programma helpt beheerders van open science infrastructuren om zowel financieel als organisatorisch strategieën en plannen te ontwikkelen, voor het voortbestaan van hun… (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from SURF (Netherlands) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}

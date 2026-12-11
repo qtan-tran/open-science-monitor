@@ -1,0 +1,39 @@
+{
+  "appearances": [
+    "2026-W50"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-11",
+    "effective": null,
+    "published": "2026-12-09",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "pending",
+  "id": "evt-eifl-renews-agreement-with-world-scientific-9c726ee6",
+  "merged_from": [],
+  "org_type": "library-association",
+  "organization": "EIFL (Electronic Information for Libraries)",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "eifl-renews-agreement-with-world-scientific-9c726ee6",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "EIFL (Electronic Information for Libraries)",
+      "source_id": "eifl",
+      "url": "https://eifl.net/news/eifl-renews-agreement-world-scientific-2"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "EIFL renews agreement with World Scientific",
+  "topics": [
+    "oa-policy",
+    "apc-bpc"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. EIFL (Electronic Information for Libraries) title: \"EIFL renews agreement with World Scientific\". EIFL has renewed and expanded its agreement with World Scientific for one year, until the end of 2027. The renewed agreement provides waived or discounted Article Processing Charges (APCs) for authors to publish in 138 hybrid or gold (fully) open access journals in various field… (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}

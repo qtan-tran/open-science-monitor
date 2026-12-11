@@ -1,0 +1,39 @@
+{
+  "appearances": [
+    "2026-W50"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-11",
+    "effective": null,
+    "published": "2026-12-07",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "pending",
+  "id": "evt-openaire-and-doaj-strengthen-partnership-to-18be159d",
+  "merged_from": [],
+  "org_type": "infrastructure",
+  "organization": "DOAJ News",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "openaire-and-doaj-strengthen-partnership-to-18be159d",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "DOAJ News",
+      "source_id": "doaj",
+      "url": "https://blog.doaj.org/2026/12/07/openaire-and-doaj-strengthen-partnership-to-advance-open-scholarly-communication/"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "OpenAIRE and DOAJ strengthen partnership to advance open scholarly communication",
+  "topics": [
+    "oa-policy",
+    "infrastructure"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. DOAJ News title: \"OpenAIRE and DOAJ strengthen partnership to advance open scholarly communication\". DOAJ and OpenAIRE have renewed their partnership to enhance global open access research by combining journal-level metadata with extensive graph infrastructure, fostering open science, transparency, and improved discoverability for stakeholders worldwide. OpenAIRE and the Direct… (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from DOAJ News not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}
