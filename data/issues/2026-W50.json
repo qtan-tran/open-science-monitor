@@ -2,18 +2,17 @@
   "id": "2026-W50",
   "week_start": "2026-12-07",
   "generated_at": "2026-12-11T23:49:45.437Z",
-  "status": "draft",
-  "summary": "4 item(s) cleared the relevance gate. Editorial review pending.",
-  "signal": "",
+  "status": "published",
+  "summary": "EIFL renewed its World Scientific agreement through 2027 with waived or discounted APCs for corresponding authors in 35 partner countries; OpenAIRE and DOAJ renewed their MoU to connect the DOAJ journal index with the OpenAIRE Graph; and Open Science NL funded SURF to train open science infrastructure managers in long-term financial and organisational sustainability.",
+  "signal": "All three items are about making open access dependable, not just available: affordable publishing for the countries that APCs price out, shared metadata between non-profit indexes, and funded training for the sustainability of the services underneath.",
   "headline_event": "evt-eifl-renews-agreement-with-world-scientific-9c726ee6",
   "items": [
     "evt-eifl-renews-agreement-with-world-scientific-9c726ee6",
     "evt-openaire-and-doaj-strengthen-partnership-to-18be159d",
-    "evt-surf-krijgt-subsidie-community-learning-programma-140c5bc8",
-    "evt-winnaars-dutch-data-prize-2026-bekend-c478631d"
+    "evt-surf-krijgt-subsidie-community-learning-programma-140c5bc8"
   ],
   "counts": {
-    "items": 4,
+    "items": 3,
     "candidates": 42,
     "sources_checked": 18,
     "sources_failed": 0

@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-eifl-renews-agreement-with-world-scientific-9c726ee6",
   "merged_from": [],
   "org_type": "library-association",
@@ -30,10 +30,10 @@
   "supersedes": null,
   "title": "EIFL renews agreement with World Scientific",
   "topics": [
-    "oa-policy",
-    "apc-bpc"
+    "apc-bpc",
+    "equity"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. EIFL (Electronic Information for Libraries) title: \"EIFL renews agreement with World Scientific\". EIFL has renewed and expanded its agreement with World Scientific for one year, until the end of 2027. The renewed agreement provides waived or discounted Article Processing Charges (APCs) for authors to publish in 138 hybrid or gold (fully) open access journals in various field… (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "EIFL renewed and expanded its agreement with World Scientific for one year, until the end of 2027. Corresponding authors in 26 EIFL partner countries get fully waived Article Processing Charges in 138 of the publisher's hybrid and gold (fully) open access journals, and authors in a further nine partner countries get discounted APCs. The 35 eligible countries range from Albania and Georgia to Kenya, Ukraine and Zimbabwe; World Scientific has built its position as the largest international scientific publisher in the Asia-Pacific region over the past three decades.",
+  "why_it_matters": "The renewal keeps an APC-free route to a large commercial journal list for exactly the countries where article charges are least affordable, which is the gap that pure APC models leave open. It is also a live example of consortial negotiation working for the Global South: the deal is maintained at the level of EIFL's country network, not by individual libraries, extending affordable open access publishing to places that would not reach these terms alone."
 }

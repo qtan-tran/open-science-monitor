@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-surf-krijgt-subsidie-community-learning-programma-140c5bc8",
   "merged_from": [],
   "org_type": "infrastructure",
@@ -30,10 +30,9 @@
   "supersedes": null,
   "title": "SURF krijgt subsidie community learning programma voor verduurzaming open science infrastructuur",
   "topics": [
-    "oa-policy",
     "infrastructure"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. SURF (Netherlands) title: \"SURF krijgt subsidie community learning programma voor verduurzaming open science infrastructuur\". Voor de ontwikkeling van een nieuw community learning programma krijgt SURF subsidie van Open Science NL. Het programma helpt beheerders van open science infrastructuren om zowel financieel als organisatorisch strategieën en plannen te ontwikkelen, voor het voortbestaan van hun… (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from SURF (Netherlands) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "SURF received a grant from Open Science NL to develop and run a community learning programme for the managers of open science infrastructure. The programme addresses a gap the funder names explicitly: repositories, platforms, databases and services often run on short project grants, volunteer work or otherwise uncertain income, and technical expertise alone does not keep them alive. The programme trains managers in long-term financial and organisational sustainability across three areas: strategic core skills (governance, finance, funding mixes, budget planning, stakeholder engagement), technological best practices, and long-term sustainability strategies, with the Netherlands eScience Center and other partners contributing expertise.",
+  "why_it_matters": "Funders increasingly diagnose the weakness of open science infrastructure not as technology but as financing and governance. The Dutch answer is to industrialise the knowledge: a national training programme that turns infrastructure managers into operators who can build a business case, a funding mix and sound governance. If it works, it is a transferable model for other countries and a concrete follow-up to the infrastructure-sustainability gap that European open science policy keeps naming."
 }

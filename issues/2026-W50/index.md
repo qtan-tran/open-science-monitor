@@ -1,64 +1,54 @@
 # Open Science Monitor — 2026-W50 (7 December 2026 – 11 December 2026)
 
-> Draft issue — pending editorial review. Publishes when the review sets status to "published". Generated 2026-12-11T23:49:45.437Z. 4 item(s) recorded within the monitored source list. Source failures and coverage notes: see run report in `data/issues/2026-W50.json`.
+> Published. Generated 2026-12-11T23:49:45.437Z. 3 item(s) recorded within the monitored source list. Source failures and coverage notes: see run report in `data/issues/2026-W50.json`.
 
-4 item(s) cleared the relevance gate. Editorial review pending.
+EIFL renewed its World Scientific agreement through 2027 with waived or discounted APCs for corresponding authors in 35 partner countries; OpenAIRE and DOAJ renewed their MoU to connect the DOAJ journal index with the OpenAIRE Graph; and Open Science NL funded SURF to train open science infrastructure managers in long-term financial and organisational sustainability.
+
+## Overall signal
+
+All three items are about making open access dependable, not just available: affordable publishing for the countries that APCs price out, shared metadata between non-profit indexes, and funded training for the sustainability of the services underneath.
 
 ## 1. EIFL renews agreement with World Scientific
 
-**EIFL (Electronic Information for Libraries)** — new · Global · topics: oa-policy, apc-bpc · announcement · unverified
+**EIFL (Electronic Information for Libraries)** — new · Global · topics: apc-bpc, equity · announcement
 
 Published: 2026-12-09 · Recorded: 2026-12-11
 
 Sources: [EIFL (Electronic Information for Libraries)](https://eifl.net/news/eifl-renews-agreement-world-scientific-2) (primary)
 
-**What changed:** Pending editorial review. EIFL (Electronic Information for Libraries) title: "EIFL renews agreement with World Scientific". EIFL has renewed and expanded its agreement with World Scientific for one year, until the end of 2027. The renewed agreement provides waived or discounted Article Processing Charges (APCs) for authors to publish in 138 hybrid or gold (fully) open access journals in various field… (Auto-stub; verify against the source before publishing.)
+**What changed:** EIFL renewed and expanded its agreement with World Scientific for one year, until the end of 2027. Corresponding authors in 26 EIFL partner countries get fully waived Article Processing Charges in 138 of the publisher's hybrid and gold (fully) open access journals, and authors in a further nine partner countries get discounted APCs. The 35 eligible countries range from Albania and Georgia to Kenya, Ukraine and Zimbabwe; World Scientific has built its position as the largest international scientific publisher in the Asia-Pacific region over the past three decades.
 
-**Why it matters:** Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** The renewal keeps an APC-free route to a large commercial journal list for exactly the countries where article charges are least affordable, which is the gap that pure APC models leave open. It is also a live example of consortial negotiation working for the Global South: the deal is maintained at the level of EIFL's country network, not by individual libraries, extending affordable open access publishing to places that would not reach these terms alone.
 
 Event ID: `evt-eifl-renews-agreement-with-world-scientific-9c726ee6`
 
 ## 2. OpenAIRE and DOAJ strengthen partnership to advance open scholarly communication
 
-**DOAJ News** — new · Global · topics: oa-policy, infrastructure · announcement · unverified
+**DOAJ News** — new · Global · topics: infrastructure · announcement
 
 Published: 2026-12-07 · Recorded: 2026-12-11
 
 Sources: [DOAJ News](https://blog.doaj.org/2026/12/07/openaire-and-doaj-strengthen-partnership-to-advance-open-scholarly-communication/) (primary)
 
-**What changed:** Pending editorial review. DOAJ News title: "OpenAIRE and DOAJ strengthen partnership to advance open scholarly communication". DOAJ and OpenAIRE have renewed their partnership to enhance global open access research by combining journal-level metadata with extensive graph infrastructure, fostering open science, transparency, and improved discoverability for stakeholders worldwide. OpenAIRE and the Direct… (Auto-stub; verify against the source before publishing.)
+**What changed:** DOAJ and OpenAIRE renewed their collaboration through a new Memorandum of Understanding. The partnership connects the DOAJ index of quality-controlled, peer-reviewed open access journals with the OpenAIRE Graph, one of the world's largest open scholarly record databases, improving interoperability and metadata exchange between the two infrastructures. Both organisations frame the goal as better quality, completeness and discoverability of open access research for researchers, libraries, publishers, funders and the wider public; DOAJ-indexed journals in particular gain visibility within the connected research graph.
 
-**Why it matters:** Pending editorial review. Editorial relevance from DOAJ News not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** Journal metadata is the connective tissue of open infrastructure: when the two flagship non-profit indexes exchange records instead of maintaining parallel silos, downstream services inherit more accurate, better-linked data and researchers find and reuse more of the record. The renewal also signals how open infrastructure is consolidating through partnership rather than competition, which is the pattern policy discussions about a resilient open science ecosystem keep calling for.
 
 Event ID: `evt-openaire-and-doaj-strengthen-partnership-to-18be159d`
 
 ## 3. SURF krijgt subsidie community learning programma voor verduurzaming open science infrastructuur
 
-**SURF (Netherlands)** — new · Europe · topics: oa-policy, infrastructure · announcement · unverified
+**SURF (Netherlands)** — new · Europe · topics: infrastructure · announcement
 
 Published: 2026-12-08 · Recorded: 2026-12-11
 
 Sources: [SURF (Netherlands)](https://www.surf.nl/nieuws/surf-krijgt-subsidie-community-learning-programma-voor-verduurzaming-open-science) (primary)
 
-**What changed:** Pending editorial review. SURF (Netherlands) title: "SURF krijgt subsidie community learning programma voor verduurzaming open science infrastructuur". Voor de ontwikkeling van een nieuw community learning programma krijgt SURF subsidie van Open Science NL. Het programma helpt beheerders van open science infrastructuren om zowel financieel als organisatorisch strategieën en plannen te ontwikkelen, voor het voortbestaan van hun… (Auto-stub; verify against the source before publishing.)
+**What changed:** SURF received a grant from Open Science NL to develop and run a community learning programme for the managers of open science infrastructure. The programme addresses a gap the funder names explicitly: repositories, platforms, databases and services often run on short project grants, volunteer work or otherwise uncertain income, and technical expertise alone does not keep them alive. The programme trains managers in long-term financial and organisational sustainability across three areas: strategic core skills (governance, finance, funding mixes, budget planning, stakeholder engagement), technological best practices, and long-term sustainability strategies, with the Netherlands eScience Center and other partners contributing expertise.
 
-**Why it matters:** Pending editorial review. Editorial relevance from SURF (Netherlands) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
+**Why it matters:** Funders increasingly diagnose the weakness of open science infrastructure not as technology but as financing and governance. The Dutch answer is to industrialise the knowledge: a national training programme that turns infrastructure managers into operators who can build a business case, a funding mix and sound governance. If it works, it is a transferable model for other countries and a concrete follow-up to the infrastructure-sustainability gap that European open science policy keeps naming.
 
 Event ID: `evt-surf-krijgt-subsidie-community-learning-programma-140c5bc8`
-
-## 4. Winnaars Dutch Data Prize 2026 bekend
-
-**SURF (Netherlands)** — new · Europe · topics: oa-policy · announcement · unverified
-
-Published: 2026-12-07 · Recorded: 2026-12-11
-
-Sources: [SURF (Netherlands)](https://www.surf.nl/nieuws/winnaars-dutch-data-prize-2026-bekend) (primary)
-
-**What changed:** Pending editorial review. SURF (Netherlands) title: "Winnaars Dutch Data Prize 2026 bekend". Op 3 december heeft RDNL de Dutch Data Prize uitgereikt aan 3 onderzoekers die hun data of bijbehorende code en software FAIR maken. Uit bijna 50 inzendingen werden in 3 categorieën prijswinnaars geselecteerd. De prijs wordt sinds 2010 elke 2 jaar uitgereikt om open science, con… (Auto-stub; verify against the source before publishing.)
-
-**Why it matters:** Pending editorial review. Editorial relevance from SURF (Netherlands) not yet assessed. (Auto-stub; a human editor must write "Why it matters" grounded only in the source.)
-
-Event ID: `evt-winnaars-dutch-data-prize-2026-bekend-c478631d`
 
 ## Run report (2026-W50)
 

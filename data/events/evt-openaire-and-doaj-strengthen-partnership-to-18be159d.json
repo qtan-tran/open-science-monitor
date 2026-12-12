@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-openaire-and-doaj-strengthen-partnership-to-18be159d",
   "merged_from": [],
   "org_type": "infrastructure",
@@ -30,10 +30,9 @@
   "supersedes": null,
   "title": "OpenAIRE and DOAJ strengthen partnership to advance open scholarly communication",
   "topics": [
-    "oa-policy",
     "infrastructure"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. DOAJ News title: \"OpenAIRE and DOAJ strengthen partnership to advance open scholarly communication\". DOAJ and OpenAIRE have renewed their partnership to enhance global open access research by combining journal-level metadata with extensive graph infrastructure, fostering open science, transparency, and improved discoverability for stakeholders worldwide. OpenAIRE and the Direct… (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from DOAJ News not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "DOAJ and OpenAIRE renewed their collaboration through a new Memorandum of Understanding. The partnership connects the DOAJ index of quality-controlled, peer-reviewed open access journals with the OpenAIRE Graph, one of the world's largest open scholarly record databases, improving interoperability and metadata exchange between the two infrastructures. Both organisations frame the goal as better quality, completeness and discoverability of open access research for researchers, libraries, publishers, funders and the wider public; DOAJ-indexed journals in particular gain visibility within the connected research graph.",
+  "why_it_matters": "Journal metadata is the connective tissue of open infrastructure: when the two flagship non-profit indexes exchange records instead of maintaining parallel silos, downstream services inherit more accurate, better-linked data and researchers find and reuse more of the record. The renewal also signals how open infrastructure is consolidating through partnership rather than competition, which is the pattern policy discussions about a resilient open science ecosystem keep calling for."
 }
