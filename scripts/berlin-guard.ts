@@ -16,6 +16,10 @@
 // Usage in a workflow step:
 //   - id: guard
 //     run: node scripts/berlin-guard.ts >> "$GITHUB_OUTPUT"
+// Only the `run=…` line goes to stdout, because the whole stdout is
+// redirected into $GITHUB_OUTPUT: any other line without `=` breaks the
+// runner's file-command parser ("Invalid format") and fails the step.
+// Informational messages go to stderr instead.
 // Subsequent steps: if: github.event_name == 'workflow_dispatch' || steps.guard.outputs.run == 'true'
 
 import * as fs from "node:fs";
@@ -33,6 +37,6 @@ if (isFridayBerlinRunSlot(now) || isWithinBerlinRunWeek(now)) {
   const issueFile = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "data", "issues", `${week}.json`);
   const issueExists = fs.existsSync(issueFile);
   run = issueExists ? "false" : "true";
-  if (issueExists) console.log(`data/issues/${week}.json already exists; skipping`);
+  if (issueExists) console.error(`data/issues/${week}.json already exists; skipping`);
 }
 console.log(`run=${run}`);
