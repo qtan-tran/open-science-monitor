@@ -1,0 +1,38 @@
+{
+  "appearances": [
+    "2026-W51"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-18",
+    "effective": null,
+    "published": "2026-12-16",
+    "updated": null
+  },
+  "doc_type": "study",
+  "editorial_status": "pending",
+  "id": "evt-internet-governance-forum-2026-3a1f1177",
+  "merged_from": [],
+  "org_type": "library-association",
+  "organization": "EIFL (Electronic Information for Libraries)",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "internet-governance-forum-2026-3a1f1177",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "EIFL (Electronic Information for Libraries)",
+      "source_id": "eifl",
+      "url": "https://eifl.net/events/internet-governance-forum-2026"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "Internet Governance Forum 2026",
+  "topics": [
+    "equity"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. EIFL (Electronic Information for Libraries) title: \"Internet Governance Forum 2026\". Ramune Petuchovaite , Manager of the EIFL Public Library Innovation Programme, will participate in the 21st annual Internet Governance Forum (IGF) online. She has been invited to present the case study 'Public libraries as enablers of meaningful connectivity', based on the outco… (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}

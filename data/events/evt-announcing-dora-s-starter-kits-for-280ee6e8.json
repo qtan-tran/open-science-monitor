@@ -1,0 +1,38 @@
+{
+  "appearances": [
+    "2026-W51"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-18",
+    "effective": null,
+    "published": "2026-12-17",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "pending",
+  "id": "evt-announcing-dora-s-starter-kits-for-280ee6e8",
+  "merged_from": [],
+  "org_type": "initiative",
+  "organization": "DORA (San Francisco Declaration on Research Assessment)",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "announcing-dora-s-starter-kits-for-280ee6e8",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "DORA (San Francisco Declaration on Research Assessment)",
+      "source_id": "dora",
+      "url": "https://sfdora.org/2026/12/17/starter-kit-announcement/"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "Announcing DORA’s Starter Kits for Responsible Research Assessment",
+  "topics": [
+    "research-assessment"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. DORA (San Francisco Declaration on Research Assessment) title: \"Announcing DORA’s Starter Kits for Responsible Research Assessment\". An international action group, co-led by Lizzie Gadd and Giovanna Lima, reviewed assessment frameworks, policies, and literature to see whether reform initiatives share a common set of researcher assessment dimensions. It found wide variation in terms and practice, and makes the… (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from DORA (San Francisco Declaration on Research Assessment) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}

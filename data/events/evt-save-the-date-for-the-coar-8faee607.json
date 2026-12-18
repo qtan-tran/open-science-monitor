@@ -1,0 +1,38 @@
+{
+  "appearances": [
+    "2026-W51"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-18",
+    "effective": null,
+    "published": "2026-12-15",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "pending",
+  "id": "evt-save-the-date-for-the-coar-8faee607",
+  "merged_from": [],
+  "org_type": "infrastructure",
+  "organization": "COAR (Confederation of Open Access Repositories)",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "save-the-date-for-the-coar-8faee607",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "COAR (Confederation of Open Access Repositories)",
+      "source_id": "coar",
+      "url": "https://coar-repositories.org/news-updates/save-the-date-for-the-coar-annual-meeting-may-13-14-2027/"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "Save the date for the COAR Annual Meeting: May 13 & 14, 2027",
+  "topics": [
+    "repositories"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. COAR (Confederation of Open Access Repositories) title: \"Save the date for the COAR Annual Meeting: May 13 & 14, 2027\". The Digital Repository of Ireland (DRI) and COAR are very pleased to announce that the COAR Annual Meeting will take place at the Royal Irish Academy in Dublin, Ireland on May 13 & 14, 2027. The timing matters. AI, geopolitical conflict, and shrinking higher education budgets ar… (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from COAR (Confederation of Open Access Repositories) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}

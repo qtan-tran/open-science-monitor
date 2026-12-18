@@ -1,0 +1,38 @@
+{
+  "appearances": [
+    "2026-W51"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-18",
+    "effective": null,
+    "published": "2026-12-14",
+    "updated": null
+  },
+  "doc_type": "announcement",
+  "editorial_status": "pending",
+  "id": "evt-from-publication-to-public-good-why-dfdf768c",
+  "merged_from": [],
+  "org_type": "infrastructure",
+  "organization": "DOAJ News",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "from-publication-to-public-good-why-dfdf768c",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "DOAJ News",
+      "source_id": "doaj",
+      "url": "https://blog.doaj.org/2026/12/14/from-publication-to-public-good-why-open-access-needs-a-new-measure-of-success/"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "From publication to public good: Why open access needs a new measure of success",
+  "topics": [
+    "oa-policy"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. DOAJ News title: \"From publication to public good: Why open access needs a new measure of success\". While open access has successfully removed financial barriers to scholarly research, its true success should also be measured by how meaningfully knowledge reaches and benefits society beyond academia. In this guest post, medical education academic Izuchukwu Azuka Okafor discuss… (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from DOAJ News not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}

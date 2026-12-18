@@ -1,0 +1,39 @@
+{
+  "appearances": [
+    "2026-W51"
+  ],
+  "dates": {
+    "consultation_deadline": null,
+    "discovered": "2026-12-18",
+    "effective": null,
+    "published": "2026-12-15",
+    "updated": null
+  },
+  "doc_type": "report",
+  "editorial_status": "pending",
+  "id": "evt-results-of-projects-advancing-no-fee-2e88a4bd",
+  "merged_from": [],
+  "org_type": "library-association",
+  "organization": "EIFL (Electronic Information for Libraries)",
+  "policy_id": null,
+  "region": "Global",
+  "slug": "results-of-projects-advancing-no-fee-2e88a4bd",
+  "sources": [
+    {
+      "kind": "primary",
+      "label": "EIFL (Electronic Information for Libraries)",
+      "source_id": "eifl",
+      "url": "https://eifl.net/news/results-projects-advancing-no-fee-oa-journals-africa-1"
+    }
+  ],
+  "status": "new",
+  "supersedes": null,
+  "title": "Results of projects advancing no-fee OA journals in Africa",
+  "topics": [
+    "oa-policy",
+    "apc-bpc"
+  ],
+  "verified": false,
+  "what_changed": "Pending editorial review. EIFL (Electronic Information for Libraries) title: \"Results of projects advancing no-fee OA journals in Africa\". We’ve received reports from two more projects aiming to strengthen the quality and sustainability of African no-fee open access (OA) publishing, and we are happy to share results from journals based in Angola and South Africa. (Auto-stub; verify against the source before publishing.)",
+  "why_it_matters": "Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+}

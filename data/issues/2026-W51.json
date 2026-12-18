@@ -1,0 +1,339 @@
+{
+  "id": "2026-W51",
+  "week_start": "2026-12-14",
+  "generated_at": "2026-12-18T13:11:52.894Z",
+  "status": "draft",
+  "summary": "10 item(s) cleared the relevance gate. Editorial review pending.",
+  "signal": "",
+  "headline_event": "evt-diamond-open-access-festival-bc51acf9",
+  "items": [
+    "evt-diamond-open-access-festival-bc51acf9",
+    "evt-results-of-projects-advancing-no-fee-2e88a4bd",
+    "evt-a-shared-language-for-responsible-research-be97023d",
+    "evt-announcing-dora-s-starter-kits-for-280ee6e8",
+    "evt-building-capacity-for-responsible-research-assessment-986b36a3",
+    "evt-from-publication-to-public-good-why-dfdf768c",
+    "evt-what-s-next-for-the-grc-07f58a71",
+    "evt-creative-commons-licenses-in-scholarly-journals-74a7159e",
+    "evt-internet-governance-forum-2026-3a1f1177",
+    "evt-save-the-date-for-the-coar-8faee607"
+  ],
+  "counts": {
+    "items": 10,
+    "candidates": 44,
+    "sources_checked": 18,
+    "sources_failed": 0
+  },
+  "run_report": {
+    "cutoff": "2026-12-18T07:30:00.000Z",
+    "horizon_from": "2026-12-11T07:30:00.000Z",
+    "sources_checked": 18,
+    "sources_failed": 0,
+    "failures": [],
+    "sources": [
+      {
+        "id": "nsf",
+        "ok": true,
+        "new_candidates": 15
+      },
+      {
+        "id": "coalition-s",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "anr",
+        "ok": true,
+        "new_candidates": 0
+      },
+      {
+        "id": "ukri",
+        "ok": true,
+        "new_candidates": 20
+      },
+      {
+        "id": "coar",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "sparc",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "doaj",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "dora",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "fapesp",
+        "ok": true,
+        "new_candidates": 7
+      },
+      {
+        "id": "eosc",
+        "ok": true,
+        "new_candidates": 0
+      },
+      {
+        "id": "oaspa",
+        "ok": true,
+        "new_candidates": 8
+      },
+      {
+        "id": "force11",
+        "ok": true,
+        "new_candidates": 8
+      },
+      {
+        "id": "twas",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "surf",
+        "ok": true,
+        "new_candidates": 15
+      },
+      {
+        "id": "ardc",
+        "ok": true,
+        "new_candidates": 0
+      },
+      {
+        "id": "eifl",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "clacso",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "scielo",
+        "ok": true,
+        "new_candidates": 10
+      }
+    ],
+    "notes": [],
+    "llm_assisted": false,
+    "not_shortlisted": [
+      {
+        "title": "Podcast: Programming nanoparticles to build new materials",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Pandemic project creates unprecedented view of England’s health",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Sir Warren East appointed to UKRI Board",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Shaping the feast of Christmas future",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Global experts publish roadmap for space weather resilience",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Motion capture creates first 3D movies of people’s hearts",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "A very science Christmas: wonder is where discovery begins",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Independent review of specialist research providers announced",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "£80 million boost for Future Connectivity Hubs",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Divulgada lista de supervisores para bolsas FAPESP e Unesco-TWAS",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Centro apoiado pela FAPESP vai usar IA na busca por novos medicamentos",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Marés atmosféricas influenciam o relógio biológico e o comportamento de insetos",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "VÍDEO | Tecnologia orienta poda de árvore para diminuir risco de queda",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Revista da Faculdade de Saúde Pública da USP recebe trabalhos para edição especial",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "ICTP-SAIFR promove escola sobre modelagem do sistema imunológico",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Exposição no MAC-USP traça panorama de cinco décadas de videoarte",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Science diplomacy as a foundation for global stability",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Update SURF AI: eduGenAI langer in pilotfase, AI-hub live in januari",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Quantumveiligheid: waarom onderwijs en onderzoek nu in actie moeten komen",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Hoogtepunten SURF-ledenraad 9 december 2026",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Team Campfirewall wint SURFcert’s Capture the Flag 2026",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Season's greetings from EIFL",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Fronteras, desigualdades y resistencias en América Latina y el Caribe",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "El GT CLACSO Ciencia social móvil y politizada ha publicado un nuevo dossier",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "…and 9 more",
+        "reason": "low relevance; see source counts above"
+      },
+      {
+        "title": "NSF awards funding to expand student and educator participation in Presidential SI Challenge",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: 3D printing is about to go beyond plastic",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF announces inaugural X-Labs selections focused on advancing scientific instrumentation",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: Lasers so powerful we can't measure them",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF statement on advancing the Thirty-Meter Telescope to the Final Design Phase",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: Can CRISPR change the future of food?",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: Tiny robots could revolutionize medicine",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: Helping doctors save lives before it's too late",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: The laser that could break the laws of physics",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "New dwarf planet candidate discovered by NSF–DOE Rubin Observatory",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: The future of electronics goes beyond circuit boards",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Plan S: Annual Review 2025",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Bengaluru Roadmap and Action Plan on Diamond Open Access",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S appoints Curt Rice as Director",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S appoints OPERAS as new Host Secretariat",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Tender for the identification of cOAlition S Host Secretariat",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Vacancy: Director of cOAlition S",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S reinforces Open Access commitment while advancing next strategic phase",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S Executive Director, Johan Rooryck, to leave cOAlition S in July 2025",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "DIAMAS project releases Diamond Open Access Recommendations and Guidelines",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S Head of Strategy, Robert Kiley, to conclude role in June 2025",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "New partnership to transform national knowledge exchange metrics",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "ProQure drives quantum computing towards commercial reality",
+        "reason": "older publication surfaced only now; before the collection window"
+      }
+    ]
+  },
+  "paths": {
+    "markdown": "issues/2026-W51/index.md",
+    "html": "issues/2026-W51/index.html",
+    "substack": "issues/2026-W51/substack.md"
+  }
+}
