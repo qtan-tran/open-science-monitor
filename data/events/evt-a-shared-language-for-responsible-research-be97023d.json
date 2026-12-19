@@ -10,13 +10,13 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-a-shared-language-for-responsible-research-be97023d",
   "merged_from": [],
   "org_type": "initiative",
   "organization": "DORA (San Francisco Declaration on Research Assessment)",
   "policy_id": null,
-  "region": "Global",
+  "region": "Asia Pacific",
   "slug": "a-shared-language-for-responsible-research-be97023d",
   "sources": [
     {
@@ -30,9 +30,10 @@
   "supersedes": null,
   "title": "A Shared Language for Responsible Research Assessment: The Japanese Edition of DORA’s Guide for Funders",
   "topics": [
-    "research-assessment"
+    "research-assessment",
+    "multilingualism"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. DORA (San Francisco Declaration on Research Assessment) title: \"A Shared Language for Responsible Research Assessment: The Japanese Edition of DORA’s Guide for Funders\". The post A Shared Language for Responsible Research Assessment: The Japanese Edition of DORA’s Guide for Funders appeared first on DORA . (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from DORA (San Francisco Declaration on Research Assessment) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "DORA published a Japanese edition of its Practical Guide to Implementing Responsible Research Assessment at Research Funding Organizations, translated in partnership with three of Japan's premier funding agencies - JST, JSPS and NEDO - together with researchers from the University of Tokyo and Okayama University, coordinated by DORA Steering Committee member Takayuki Hayashi. The translation gives Japanese funders standardized RRA terminology and implementation benchmarks; a companion Japanese translation of the guide for research performing organizations is also available. The authors note that Japan has long used narrative-style CV elements in funding and recruitment without calling them that, and is now weighing how AI should and should not enter research evaluation.",
+  "why_it_matters": "Responsible assessment reform has been shaped mainly in Europe and the Americas; a cross-agency translation on this scale signals that Japan's major funders intend to engage on their own terms rather than observe. Shared terminology is what makes cross-country policy learning possible, and the collaboration of three agencies that rarely co-operate marks RRA as a priority in Japanese research policy."
 }

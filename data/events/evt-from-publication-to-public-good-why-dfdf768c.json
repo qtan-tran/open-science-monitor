@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-from-publication-to-public-good-why-dfdf768c",
   "merged_from": [],
   "org_type": "infrastructure",
@@ -32,7 +32,7 @@
   "topics": [
     "oa-policy"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. DOAJ News title: \"From publication to public good: Why open access needs a new measure of success\". While open access has successfully removed financial barriers to scholarly research, its true success should also be measured by how meaningfully knowledge reaches and benefits society beyond academia. In this guest post, medical education academic Izuchukwu Azuka Okafor discuss… (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from DOAJ News not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "In a guest post on the DOAJ blog, medical education academic Izuchukwu Azuka Okafor argues that open access should measure its success not only by how much research is made available but by how much of it becomes useful to society. Free-to-read is a necessary step, he writes, but technical articles still fail to reach healthcare workers, policymakers or the communities the research is about. He points to plain-language summaries, public engagement and better pathways from publication to practice as the next frontier, citing evidence-use research from Mozambique, South Africa and Zimbabwe.",
+  "why_it_matters": "This is a perspective piece rather than a policy change, but it names the debate that shadows every open access milestone: downloads and citations say nothing about whether knowledge reaches people who can act on it. As funders increasingly demand societal impact narratives, the argument that 'available' should not be the finish line is one OA policy will have to answer."
 }

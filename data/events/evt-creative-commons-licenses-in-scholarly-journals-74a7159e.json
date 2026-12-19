@@ -10,13 +10,13 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-creative-commons-licenses-in-scholarly-journals-74a7159e",
   "merged_from": [],
   "org_type": "library-association",
   "organization": "EIFL (Electronic Information for Libraries)",
   "policy_id": null,
-  "region": "Global",
+  "region": "Europe",
   "slug": "creative-commons-licenses-in-scholarly-journals-74a7159e",
   "sources": [
     {
@@ -32,7 +32,7 @@
   "topics": [
     "licensing"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. EIFL (Electronic Information for Libraries) title: \"Creative Commons Licenses in Scholarly Journals\". Join us for ‘Creative Commons Licenses in Scholarly Journals: Common Issues and Practical Fixes’, a webinar for journal editors and publishers organized by the OPERAS Best Practices Special Interest Group. (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "EIFL announced its participation in 'Creative Commons Licenses in Scholarly Journals: Common Issues and Practical Fixes', a webinar (17 December 2026) for journal editors and publishers organised by the OPERAS Best Practices Special Interest Group. Speakers - Iva Melinscak Zlodi (University of Zagreb), Milica Sevkusic (EIFL Open Access Programme) and Aricia Bassinet (Universite de Lorraine) - worked through recurring licensing problems in journals: incomplete licence information, misleading licence descriptions and conflicting rights statements. The session showed where to display licence information on article landing pages and in full texts, what to include in article metadata, and how to keep it consistent with the journal's licensing policy.",
+  "why_it_matters": "Licensing is where open access most often fails in practice: readers cannot confidently reuse what the licence statement misdescribes, and machine reuse depends on correct metadata. A fix-oriented session aimed at journal editors, grounded in the OPERAS best-practice work, targets the exact people who can repair these errors at the source."
 }

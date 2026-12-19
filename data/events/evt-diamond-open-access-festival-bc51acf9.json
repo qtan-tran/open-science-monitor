@@ -10,13 +10,13 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-diamond-open-access-festival-bc51acf9",
   "merged_from": [],
   "org_type": "library-association",
   "organization": "EIFL (Electronic Information for Libraries)",
   "policy_id": null,
-  "region": "Global",
+  "region": "Europe",
   "slug": "diamond-open-access-festival-bc51acf9",
   "sources": [
     {
@@ -30,10 +30,9 @@
   "supersedes": null,
   "title": "Diamond Open Access Festival",
   "topics": [
-    "oa-policy",
     "diamond-oa"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. EIFL (Electronic Information for Libraries) title: \"Diamond Open Access Festival\". The first Diamond Open Access Festival, organized as part of the EU-funded AEGIS-OA project, where EIFL is a partner, brings together people working on and interested in Diamond Open Access (OA) for three days of exchange, experimentation and collaboration. (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from EIFL (Electronic Information for Libraries) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "The first Diamond Open Access Festival was announced: three online days (23-25 February 2027) organised as part of the EU-funded AEGIS-OA project, where EIFL is a partner. The festival is explicitly not a traditional conference but an open space for the Diamond OA community to meet, share what works, explore ideas and work together. Contributions - workshops, demonstrations, discussions, interactive activities - are welcome from libraries, publishers, researchers, infrastructure providers and others in scholarly communication, including ideas still in development. EIFL's Iryna Kuchma and Milica Sevkusic sit on the festival programme committee.",
+  "why_it_matters": "European Diamond OA work is reaching the stage where the community wants shared spaces rather than only project meetings. A first-ever festival is a small but real signal of consolidation - and a call for contributions that welcomes half-formed ideas lowers the barrier for the smaller journals and services that most need the exchange."
 }

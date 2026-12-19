@@ -10,13 +10,13 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-building-capacity-for-responsible-research-assessment-986b36a3",
   "merged_from": [],
   "org_type": "initiative",
   "organization": "DORA (San Francisco Declaration on Research Assessment)",
   "policy_id": null,
-  "region": "Global",
+  "region": "Latin America & Caribbean",
   "slug": "building-capacity-for-responsible-research-assessment-986b36a3",
   "sources": [
     {
@@ -32,7 +32,7 @@
   "topics": [
     "research-assessment"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. DORA (San Francisco Declaration on Research Assessment) title: \"Building Capacity for Responsible Research Assessment: Lessons from FOLEC’s Evaluator Training\". How can responsible research assessment be implemented in practice? Learn from Finland's FIN-CAM and discussions on assessment criteria, qualitative evaluation, and research careers. The post Building Capacity for Responsible Research Assessment: Lessons from FOLEC’s Evaluator T… (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from DORA (San Francisco Declaration on Research Assessment) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "At DORA's Q4 2026 community-of-practice meeting, Daniela Perrotta presented the Latin American Forum for Research Assessment (FOLEC) School of Evaluators, launched in 2024 on the premise that principles do not change assessment - evaluators do. The inaugural 10-week virtual seminar drew over 650 participants from more than 20 countries, free of charge by decision of CLACSO. The school has since evolved into three formats: the 10-week virtual seminar, a five-module CLACSO-certified Advanced Diploma (second cohort running to December 2026), and a five-day intensive school for university authorities and policymakers, first held at UNAM in Mexico City, with bilateral workshops being established in Honduras, Panama and Mexico.",
+  "why_it_matters": "The school is concrete evidence that assessment reform in Latin America is scaling through training rather than declarations. Its design answers a question every region faces: the researcher submitting a grant proposal on Monday is often the peer reviewer on the evaluation panel on Friday, so evaluator training doubles as capacity building for the whole system. The Global Research Council already counts FOLEC among the top international mobilizers of responsible research assessment."
 }

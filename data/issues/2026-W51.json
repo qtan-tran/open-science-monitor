@@ -2,24 +2,22 @@
   "id": "2026-W51",
   "week_start": "2026-12-14",
   "generated_at": "2026-12-18T13:11:52.894Z",
-  "status": "draft",
-  "summary": "10 item(s) cleared the relevance gate. Editorial review pending.",
-  "signal": "",
-  "headline_event": "evt-diamond-open-access-festival-bc51acf9",
+  "status": "published",
+  "summary": "A research-assessment week: DORA launched role-specific Starter Kits and a Japanese edition of its funder guide (with JST, JSPS and NEDO), FOLEC presented its Latin American School of Evaluators, and the Global Research Council's RRA working group set its 2027 implementation phase. On the Diamond OA side, EIFL reported results from two more no-fee journal projects in South Africa and Angola, the first Diamond Open Access Festival was announced for February 2027, an OPERAS webinar tackled broken Creative Commons licensing in journals, and a DOAJ guest post argued for measuring open access by public benefit.",
+  "signal": "The common thread is implementation over declaration: assessment reform is shipping tools, translations, training and coordination, while Diamond OA keeps building projects, community spaces and practical fixes on the ground.",
+  "headline_event": "evt-announcing-dora-s-starter-kits-for-280ee6e8",
   "items": [
-    "evt-diamond-open-access-festival-bc51acf9",
+    "evt-announcing-dora-s-starter-kits-for-280ee6e8",
     "evt-results-of-projects-advancing-no-fee-2e88a4bd",
     "evt-a-shared-language-for-responsible-research-be97023d",
-    "evt-announcing-dora-s-starter-kits-for-280ee6e8",
     "evt-building-capacity-for-responsible-research-assessment-986b36a3",
-    "evt-from-publication-to-public-good-why-dfdf768c",
     "evt-what-s-next-for-the-grc-07f58a71",
+    "evt-diamond-open-access-festival-bc51acf9",
     "evt-creative-commons-licenses-in-scholarly-journals-74a7159e",
-    "evt-internet-governance-forum-2026-3a1f1177",
-    "evt-save-the-date-for-the-coar-8faee607"
+    "evt-from-publication-to-public-good-why-dfdf768c"
   ],
   "counts": {
-    "items": 10,
+    "items": 8,
     "candidates": 44,
     "sources_checked": 18,
     "sources_failed": 0

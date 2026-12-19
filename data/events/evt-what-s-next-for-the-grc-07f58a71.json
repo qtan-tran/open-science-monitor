@@ -10,7 +10,7 @@
     "updated": null
   },
   "doc_type": "announcement",
-  "editorial_status": "pending",
+  "editorial_status": "edited",
   "id": "evt-what-s-next-for-the-grc-07f58a71",
   "merged_from": [],
   "org_type": "initiative",
@@ -32,7 +32,7 @@
   "topics": [
     "research-assessment"
   ],
-  "verified": false,
-  "what_changed": "Pending editorial review. DORA (San Francisco Declaration on Research Assessment) title: \"What’s Next for the GRC Responsible Research Assessment Working Group?\". Funders explore how responsible research assessment, scholarly communication, and open funding metadata can work together to support fair, transparent, and inclusive research evaluation in the Q3 2026 DORA Funder Groups meetings. The post What’s Next for the GRC Responsible Rese… (Auto-stub; verify against the source before publishing.)",
-  "why_it_matters": "Pending editorial review. Editorial relevance from DORA (San Francisco Declaration on Research Assessment) not yet assessed. (Auto-stub; a human editor must write \"Why it matters\" grounded only in the source.)"
+  "verified": true,
+  "what_changed": "At DORA's December 3 Funder Discussion Group meetings, the Global Research Council's Responsible Research Assessment Working Group set out its next phase. Since 2022 the group has built a shared global understanding of RRA, anchored by the 11 Dimensions of RRA (2024) and a growing case study library, and in May 2026 launched a Practical Guide and a Self-Assessment Tool for funders. The focus now is implementation and accessibility: the Self-Assessment Tool is being translated into French, Arabic, Spanish and Portuguese for release at the GRC Annual Meeting in Cape Town (24-28 May 2027), two member funders are piloting it, DORA and the group are co-developing a free self-paced online course (pilot early 2027, launch May 2027), case studies are being cross-posted, and the group is transitioning into a 'network of networks' while contributing to the GRC's 2027 theme on curiosity-driven research.",
+  "why_it_matters": "This is what global coordination looks like after the declaration phase: shared tools, translations, pilots and training run through the GRC's regional meeting structure toward a 2027 statement of principles. For funders outside Europe and North America, the translated self-assessment tool and the free course matter most - they make participation practical rather than theoretical. The move to a network of networks signals the agenda is being institutionalised, not wound down."
 }
