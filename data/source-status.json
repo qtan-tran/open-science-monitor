@@ -1,95 +1,95 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-25",
   "entries": {
     "nsf": {
       "ok": true,
       "items": 15,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "anr": {
       "ok": true,
       "items": 0,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "ukri": {
       "ok": true,
       "items": 20,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "coar": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "doaj": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "fapesp": {
       "ok": true,
-      "items": 7,
-      "last_checked": "2026-12-18"
+      "items": 0,
+      "last_checked": "2026-12-25"
     },
     "scielo": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "sparc": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "dora": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "oaspa": {
       "ok": true,
       "items": 8,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "coalition-s": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "force11": {
       "ok": true,
       "items": 8,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "twas": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "eosc": {
       "ok": true,
       "items": 0,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "clacso": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "surf": {
       "ok": true,
       "items": 15,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "ardc": {
       "ok": true,
       "items": 0,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     },
     "eifl": {
       "ok": true,
       "items": 10,
-      "last_checked": "2026-12-18"
+      "last_checked": "2026-12-25"
     }
   }
 }

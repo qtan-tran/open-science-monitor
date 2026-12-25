@@ -1,13 +1,14 @@
 {
   "appearances": [
-    "2026-W51"
+    "2026-W51",
+    "2026-W52"
   ],
   "dates": {
     "consultation_deadline": null,
     "discovered": "2026-12-18",
     "effective": null,
     "published": "2026-12-18",
-    "updated": null
+    "updated": "2026-12-18"
   },
   "doc_type": "announcement",
   "editorial_status": "edited",
@@ -26,7 +27,7 @@
       "url": "https://sfdora.org/2026/12/18/folec-evaluator-training/"
     }
   ],
-  "status": "new",
+  "status": "updated",
   "supersedes": null,
   "title": "Building Capacity for Responsible Research Assessment: Lessons from FOLEC’s Evaluator Training",
   "topics": [

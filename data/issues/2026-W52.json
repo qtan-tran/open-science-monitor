@@ -1,0 +1,275 @@
+{
+  "id": "2026-W52",
+  "week_start": "2026-12-21",
+  "generated_at": "2026-12-25T14:11:27.767Z",
+  "status": "draft",
+  "summary": "2 item(s) cleared the relevance gate. Editorial review pending.",
+  "signal": "",
+  "headline_event": "evt-building-capacity-for-responsible-research-assessment-986b36a3",
+  "items": [
+    "evt-building-capacity-for-responsible-research-assessment-986b36a3",
+    "evt-what-s-next-for-the-grc-07f58a71"
+  ],
+  "counts": {
+    "items": 2,
+    "candidates": 14,
+    "sources_checked": 18,
+    "sources_failed": 0
+  },
+  "run_report": {
+    "cutoff": "2026-12-25T07:30:00.000Z",
+    "horizon_from": "2026-12-18T07:30:00.000Z",
+    "sources_checked": 18,
+    "sources_failed": 0,
+    "failures": [],
+    "sources": [
+      {
+        "id": "nsf",
+        "ok": true,
+        "new_candidates": 15
+      },
+      {
+        "id": "coalition-s",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "coar",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "anr",
+        "ok": true,
+        "new_candidates": 0
+      },
+      {
+        "id": "ukri",
+        "ok": true,
+        "new_candidates": 20
+      },
+      {
+        "id": "doaj",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "dora",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "sparc",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "fapesp",
+        "ok": true,
+        "new_candidates": 0
+      },
+      {
+        "id": "eosc",
+        "ok": true,
+        "new_candidates": 0
+      },
+      {
+        "id": "force11",
+        "ok": true,
+        "new_candidates": 8
+      },
+      {
+        "id": "oaspa",
+        "ok": true,
+        "new_candidates": 8
+      },
+      {
+        "id": "scielo",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "twas",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "ardc",
+        "ok": true,
+        "new_candidates": 0
+      },
+      {
+        "id": "surf",
+        "ok": true,
+        "new_candidates": 15
+      },
+      {
+        "id": "eifl",
+        "ok": true,
+        "new_candidates": 10
+      },
+      {
+        "id": "clacso",
+        "ok": true,
+        "new_candidates": 10
+      }
+    ],
+    "notes": [],
+    "llm_assisted": false,
+    "not_shortlisted": [
+      {
+        "title": "Thank you OASPA members and supporters!",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Science diplomacy as a foundation for global stability",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "China y el Caribe: hacia una alianza posible para la transformación productiva",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "El péndulo de las fuerzas sociales: Dependencia histórica y fragilidad de las capacidades estatales en América Latina.",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Construir en común, transformar el presente, democratizar el futuro",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Una pregunta, dos tradiciones, cuatro Iniciativas: China y América Latina ante el desafío del desarrollo autónomo y la cooperación Sur-Sur",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Transiciones verdes: De las distopías individualistas a las utopías para la vida",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Autonomía, desarrollo e integración regional: modernizar desde el Sur",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "El pensamiento radical negro se mete en el corazón de las ciencias sociales latinoamericanas",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Se realizó el encuentro inaugural de la convocatoria “Libertad Académica en el Sur Global”",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Grandes momentos del InfoCLACSO 2026 – Parte 1",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Educación ambiental y ecología política",
+        "reason": "no topical match in the relevance filter (below threshold)"
+      },
+      {
+        "title": "Podcast: Programming nanoparticles to build new materials",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF awards funding to expand student and educator participation in Presidential SI Challenge",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: 3D printing is about to go beyond plastic",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computing to work",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF announces inaugural X-Labs selections focused on advancing scientific instrumentation",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanced STEM talent",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: Lasers so powerful we can't measure them",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "NSF statement on advancing the Thirty-Meter Telescope to the Final Design Phase",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: Can CRISPR change the future of food?",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: Tiny robots could revolutionize medicine",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: Helping doctors save lives before it's too late",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: The laser that could break the laws of physics",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "New dwarf planet candidate discovered by NSF–DOE Rubin Observatory",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Podcast: The future of electronics goes beyond circuit boards",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Plan S: Annual Review 2025",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Bengaluru Roadmap and Action Plan on Diamond Open Access",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S appoints Curt Rice as Director",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S appoints OPERAS as new Host Secretariat",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Tender for the identification of cOAlition S Host Secretariat",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Vacancy: Director of cOAlition S",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S reinforces Open Access commitment while advancing next strategic phase",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S Executive Director, Johan Rooryck, to leave cOAlition S in July 2025",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "DIAMAS project releases Diamond Open Access Recommendations and Guidelines",
+        "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "cOAlition S Head of Strategy, Robert Kiley, to conclude role in June 2025",
+        "reason": "older publication surfaced only now; before the collection window"
+      }
+    ]
+  },
+  "paths": {
+    "markdown": "issues/2026-W52/index.md",
+    "html": "issues/2026-W52/index.html",
+    "substack": "issues/2026-W52/substack.md"
+  }
+}

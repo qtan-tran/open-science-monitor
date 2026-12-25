@@ -1,0 +1,12 @@
+{
+  "week": "2026-W52",
+  "status": "ok",
+  "at": "2026-12-25T14:11:27.767Z",
+  "counts": {
+    "items": 2,
+    "candidates": 14,
+    "sources_checked": 18,
+    "sources_failed": 0
+  },
+  "failures": []
+}
