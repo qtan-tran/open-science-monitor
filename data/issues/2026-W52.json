@@ -2,16 +2,13 @@
   "id": "2026-W52",
   "week_start": "2026-12-21",
   "generated_at": "2026-12-25T14:11:27.767Z",
-  "status": "draft",
-  "summary": "2 item(s) cleared the relevance gate. Editorial review pending.",
+  "status": "published",
+  "summary": "Quiet week: no new, well-sourced items passed the editorial review for 2026-W52. All 18 monitored feeds were checked successfully; the only shortlisted candidates were two DORA items already covered in issue 2026-W51, which the new carry-over guard now excludes automatically.",
   "signal": "",
-  "headline_event": "evt-building-capacity-for-responsible-research-assessment-986b36a3",
-  "items": [
-    "evt-building-capacity-for-responsible-research-assessment-986b36a3",
-    "evt-what-s-next-for-the-grc-07f58a71"
-  ],
+  "headline_event": null,
+  "items": [],
   "counts": {
-    "items": 2,
+    "items": 0,
     "candidates": 14,
     "sources_checked": 18,
     "sources_failed": 0
@@ -264,6 +261,14 @@
       {
         "title": "cOAlition S Head of Strategy, Robert Kiley, to conclude role in June 2025",
         "reason": "older publication surfaced only now; before the collection window"
+      },
+      {
+        "title": "Building Capacity for Responsible Research Assessment: Lessons from FOLEC’s Evaluator Training",
+        "reason": "already published in an earlier issue; no fresh material update in the window"
+      },
+      {
+        "title": "What’s Next for the GRC Responsible Research Assessment Working Group?",
+        "reason": "already published in an earlier issue; no fresh material update in the window"
       }
     ]
   },

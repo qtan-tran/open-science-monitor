@@ -12,6 +12,7 @@ import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import type { Server } from "node:http";
 import { createServer } from "node:http";
+import { splitCarryOvers } from "../scripts/run-issue.ts";
 
 interface RunResult {
   status: number | null;
@@ -57,7 +58,7 @@ const RSS_DEFAULT = `<?xml version="1.0"?>
 
 const ATOM_DEFAULT = `<?xml version="1.0"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>Atom Source</title>
-<entry><title>Funder coalition extends rights retention policy to books</title><link rel="alternate" href="https://example.org/rr-books"/><id>urn:x:1</id><published>2026-11-17T08:00:00Z</published><updated>2026-11-19T08:00:00Z</updated><summary>Rights retention extended to books.</summary></entry>
+<entry><title>Funder coalition extends rights retention policy to books</title><link rel="alternate" href="https://example.org/rr-books"/><id>urn:x:1</id><published>2026-11-17T08:00:00Z</published><updated>2026-11-17T08:00:00Z</updated><summary>Rights retention extended to books.</summary></entry>
 </feed>`;
 
 const RSS_NODATE = `<?xml version="1.0"?>
@@ -123,6 +124,15 @@ function eventDirCount(): number {
   const dir = path.join(root, "data", "events");
   if (!fs.existsSync(dir)) return 0;
   return fs.readdirSync(dir).filter((f) => f.endsWith(".json")).length;
+}
+
+function readAllEvents(r: string): { id: string; status: string; dates: { updated: string | null } }[] {
+  const dir = path.join(r, "data", "events");
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
 }
 
 before(async () => {
@@ -316,6 +326,7 @@ test("a normal weekly run collects, merges, labels and writes every format", asy
 test("re-running the same week is idempotent (no duplicate events, items or issues)", async () => {
   const beforeCount = eventDirCount();
   const first = readJson(path.join(root, "data", "issues", `${WEEK}.json`)) as { items: string[] };
+  const eventsBefore = readAllEvents(root);
 
   const r = await run("scripts/run-issue.ts", ["--week", WEEK, "--root", root]);
   assert.equal(r.status, 0, `re-run should succeed: ${r.stderr}`);
@@ -325,6 +336,53 @@ test("re-running the same week is idempotent (no duplicate events, items or issu
   assert.deepEqual(issues, [`${WEEK}.json`], "still exactly one issue file for this week");
   const second = readJson(path.join(root, "data", "issues", `${WEEK}.json`)) as { items: string[] };
   assert.deepEqual(second.items, first.items, "item list stable across re-runs");
+
+  // 2026-W52 regression: a feed whose <updated> merely echoes <published> is
+  // re-serialising an unchanged item, not announcing a revision. The re-run
+  // must not flip any event to "updated" or stamp dates.updated.
+  assert.deepEqual(readAllEvents(root), eventsBefore, "event records byte-stable across re-runs");
+  for (const ev of eventsBefore) {
+    assert.equal(ev.status, "new", `event ${ev.id} must stay "new" after an identical re-run`);
+    assert.equal(ev.dates.updated, null, `event ${ev.id} must not gain a phantom update date`);
+  }
+});
+
+test("splitCarryOvers keeps only fresh material updates of earlier-issue items", () => {
+  const mk = (id: string, appearances: string[], updated: string | null) =>
+    ({
+      candidate: {
+        event: { id, appearances, dates: { updated } },
+        isNew: false,
+        isUpdate: false,
+        primarySources: [],
+        relevance: 1,
+      },
+      scored: { score: 1, topics: [] },
+    }) as never;
+
+  const list = [
+    mk("already-published", ["2026-W51"], null),
+    mk("published-then-revised", ["2026-W51"], "2026-12-20"),
+    mk("brand-new", [], null),
+    mk("published-then-stale-revision", ["2026-W50"], "2026-12-10"),
+  ];
+  const { kept, carried } = splitCarryOvers(list, "2026-W52", "2026-12-18");
+  assert.deepEqual(
+    kept.map((c) => c.candidate.event.id),
+    ["published-then-revised", "brand-new"],
+    "a fresh revision or a never-published item stays",
+  );
+  assert.deepEqual(
+    carried.map((c) => c.candidate.event.id),
+    ["already-published", "published-then-stale-revision"],
+    "items already in an earlier issue without an in-window revision are carried out",
+  );
+  // No horizon (catch-up edge): any recorded update counts as fresh.
+  const lax = splitCarryOvers(list, "2026-W52", null);
+  assert.deepEqual(
+    lax.kept.map((c) => c.candidate.event.id),
+    ["published-then-revised", "brand-new", "published-then-stale-revision"],
+  );
 });
 
 test("an older story surfacing after the horizon is recorded, not silently shortlisted", async () => {

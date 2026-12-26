@@ -161,9 +161,14 @@ export function eventsFromFeedItems(
 
     if (existing) {
       // Re-run: no duplicate record. Detect material updates only.
+      // A feed's <updated> that merely echoes its publication date is a
+      // re-serialisation artefact, not a revision: ignore it, or every
+      // re-served item looks materially "updated" and carries over into the
+      // next week's issue (observed in 2026-W52).
+      const feedUpdated = updated !== null && updated !== published ? updated : null;
       const changed =
         (published !== null && published !== existing.dates.published) ||
-        (updated !== null && updated !== existing.dates.updated) ||
+        (feedUpdated !== null && feedUpdated !== existing.dates.updated) ||
         allSourceRefs.length > existing.sources.length;
       if (!changed) continue;
       const merged: Event = {
@@ -172,7 +177,7 @@ export function eventsFromFeedItems(
         dates: {
           ...existing.dates,
           published: published ?? existing.dates.published,
-          updated: updated ?? existing.dates.updated,
+          updated: feedUpdated ?? existing.dates.updated,
         },
         sources: mergeSources(existing.sources, allSourceRefs),
       };

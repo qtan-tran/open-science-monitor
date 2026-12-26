@@ -1,36 +1,8 @@
 # Open Science Monitor — 2026-W52 (21 December 2026 – 25 December 2026)
 
-> Draft issue — pending editorial review. Publishes when the review sets status to "published". Generated 2026-12-25T14:11:27.767Z. 2 item(s) recorded within the monitored source list. Source failures and coverage notes: see run report in `data/issues/2026-W52.json`.
+> Published. Generated 2026-12-25T14:11:27.767Z. 0 item(s) recorded within the monitored source list. Source failures and coverage notes: see run report in `data/issues/2026-W52.json`.
 
-2 item(s) cleared the relevance gate. Editorial review pending.
-
-## 1. Building Capacity for Responsible Research Assessment: Lessons from FOLEC’s Evaluator Training
-
-**DORA (San Francisco Declaration on Research Assessment)** — updated · Latin America & Caribbean · topics: research-assessment · announcement
-
-Published: 2026-12-18 · Updated: 2026-12-18 · Recorded: 2026-12-18
-
-Sources: [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/12/18/folec-evaluator-training/) (primary)
-
-**What changed:** At DORA's Q4 2026 community-of-practice meeting, Daniela Perrotta presented the Latin American Forum for Research Assessment (FOLEC) School of Evaluators, launched in 2024 on the premise that principles do not change assessment - evaluators do. The inaugural 10-week virtual seminar drew over 650 participants from more than 20 countries, free of charge by decision of CLACSO. The school has since evolved into three formats: the 10-week virtual seminar, a five-module CLACSO-certified Advanced Diploma (second cohort running to December 2026), and a five-day intensive school for university authorities and policymakers, first held at UNAM in Mexico City, with bilateral workshops being established in Honduras, Panama and Mexico.
-
-**Why it matters:** The school is concrete evidence that assessment reform in Latin America is scaling through training rather than declarations. Its design answers a question every region faces: the researcher submitting a grant proposal on Monday is often the peer reviewer on the evaluation panel on Friday, so evaluator training doubles as capacity building for the whole system. The Global Research Council already counts FOLEC among the top international mobilizers of responsible research assessment.
-
-Event ID: `evt-building-capacity-for-responsible-research-assessment-986b36a3`
-
-## 2. What’s Next for the GRC Responsible Research Assessment Working Group?
-
-**DORA (San Francisco Declaration on Research Assessment)** — updated · Global · topics: research-assessment · announcement
-
-Published: 2026-12-18 · Updated: 2026-12-18 · Recorded: 2026-12-18
-
-Sources: [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/12/18/grc-working-group/) (primary)
-
-**What changed:** At DORA's December 3 Funder Discussion Group meetings, the Global Research Council's Responsible Research Assessment Working Group set out its next phase. Since 2022 the group has built a shared global understanding of RRA, anchored by the 11 Dimensions of RRA (2024) and a growing case study library, and in May 2026 launched a Practical Guide and a Self-Assessment Tool for funders. The focus now is implementation and accessibility: the Self-Assessment Tool is being translated into French, Arabic, Spanish and Portuguese for release at the GRC Annual Meeting in Cape Town (24-28 May 2027), two member funders are piloting it, DORA and the group are co-developing a free self-paced online course (pilot early 2027, launch May 2027), case studies are being cross-posted, and the group is transitioning into a 'network of networks' while contributing to the GRC's 2027 theme on curiosity-driven research.
-
-**Why it matters:** This is what global coordination looks like after the declaration phase: shared tools, translations, pilots and training run through the GRC's regional meeting structure toward a 2027 statement of principles. For funders outside Europe and North America, the translated self-assessment tool and the free course matter most - they make participation practical rather than theoretical. The move to a network of networks signals the agenda is being institutionalised, not wound down.
-
-Event ID: `evt-what-s-next-for-the-grc-07f58a71`
+Quiet week: no new, well-sourced items passed the editorial review for 2026-W52. All 18 monitored feeds were checked successfully; the only shortlisted candidates were two DORA items already covered in issue 2026-W51, which the new carry-over guard now excludes automatically.
 
 ## Run report (2026-W52)
 
@@ -74,6 +46,8 @@ Checked but not shortlisted:
 - cOAlition S Executive Director, Johan Rooryck, to leave cOAlition S in July 2025 — older publication surfaced only now; before the collection window
 - DIAMAS project releases Diamond Open Access Recommendations and Guidelines — older publication surfaced only now; before the collection window
 - cOAlition S Head of Strategy, Robert Kiley, to conclude role in June 2025 — older publication surfaced only now; before the collection window
+- Building Capacity for Responsible Research Assessment: Lessons from FOLEC’s Evaluator Training — already published in an earlier issue; no fresh material update in the window
+- What’s Next for the GRC Responsible Research Assessment Working Group? — already published in an earlier issue; no fresh material update in the window
 
 ---
 

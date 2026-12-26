@@ -80,9 +80,9 @@ node scripts/run-issue.ts --dry-run
 Every run:
 
 1. Collects new or materially updated items from enabled feeds (RSS 2.0, Atom, RDF; 20 s timeout per source).
-2. Canonicalizes URLs, derives stable event IDs (`evt-…`), distinguishes published / updated / effective / consultation-deadline / discovered dates. Items with only a discovery date are labelled as discovered-only.
+2. Canonicalizes URLs, derives stable event IDs (`evt-…`), distinguishes published / updated / effective / consultation-deadline / discovered dates. Items with only a discovery date are labelled as discovered-only. A feed's `<updated>` timestamp that merely echoes its publication date is treated as a re-serialisation artefact, not a revision.
 3. Merges duplicate coverage (canonical URL identity, normalized titles, fuzzy title similarity) keeping the primary source plus additional valuable sources.
-4. Applies a relevance gate; relevant items become **candidates with pending editorial status** and auto-stub paragraphs that must be replaced by an editor.
+4. Applies a relevance gate; relevant items become **candidates with pending editorial status** and auto-stub paragraphs that must be replaced by an editor. Items already published in an earlier issue are excluded as carry-overs unless they carry a genuinely fresh material update inside this week's window; each exclusion is recorded in the run report.
 5. Validates everything against the schemas, then writes `data/issues/<week>.json`, `issues/<week>/{index.md,index.html,substack.md}`, `data/events/…`, `data/source-status.json` and `data/run-reports/<week>-*` from that one dataset.
 6. Idempotent by construction: stable IDs mean a re-run of the same week updates files, it never duplicates events or issues.
 

@@ -30,7 +30,7 @@ import { fridayBerlin830, isoWeekIdOf, mondayOfIsoWeek } from "../shared/iso-wee
 import { validate, type ValidationIssue } from "../shared/validate.ts";
 import { loadEvents, loadIssues, loadSchema, loadSiteConfig, loadSources, REPO_ROOT, rootFromArg, sourcesById } from "./lib/data.ts";
 import { collectAll } from "./pipeline/collect.ts";
-import { eventsFromFeedItems, saveEvent } from "./pipeline/events.ts";
+import { eventsFromFeedItems, saveEvent, type MergedCandidate } from "./pipeline/events.ts";
 import { applySuggestions, draftSuggestions, llmConfigFromEnv } from "./pipeline/llm.ts";
 import { nowIsoInstant, todayIso } from "./pipeline/normalize.ts";
 import { gitPrepare, gitFinalize } from "./pipeline/git-ci.ts";
@@ -41,6 +41,29 @@ import { renderAllIssueOutputs } from "./render-issue-outputs.ts";
 const MIN_FEED_SUCCESS_RATE = 0.5;
 const ITEMS_MAX = 40;
 const NOT_SHORTLISTED_MAX = 25;
+
+// Carry-over guard: an event that already appeared in an earlier issue is
+// old news to the reader. Split the shortlist into items to keep and
+// carry-overs to exclude; a carry-over survives only with a genuinely fresh
+// material update, i.e. a revision dated inside this week's window
+// (>= horizonDay). Feed re-serialisations are filtered earlier
+// (pipeline/events.ts ignores <updated> values that echo the publication
+// date), so an update date here means a real revision.
+export function splitCarryOvers<C extends { candidate: MergedCandidate }>(
+  shortlist: C[],
+  week: string,
+  horizonDay: string | null,
+): { kept: C[]; carried: C[] } {
+  const appearedBefore = (c: C) => c.candidate.event.appearances.some((w) => w < week);
+  const hasFreshUpdate = (c: C) => {
+    const upd = c.candidate.event.dates.updated;
+    return upd !== null && (horizonDay === null || upd >= horizonDay);
+  };
+  const kept: C[] = [];
+  const carried: C[] = [];
+  for (const c of shortlist) (appearedBefore(c) && !hasFreshUpdate(c) ? carried : kept).push(c);
+  return { kept, carried };
+}
 
 function parseArgs(argv: string[]): { week?: string; dryRun: boolean; root: string } {
   const out = { week: undefined as string | undefined, dryRun: false, root: REPO_ROOT };
@@ -206,6 +229,10 @@ async function main(): Promise<void> {
     .sort((a, b) => b.scored.score - a.scored.score || a.candidate.event.title.localeCompare(b.candidate.event.title))
     .slice(0, ITEMS_MAX);
   const droppedForCap = shortlisted.slice(ITEMS_MAX).length;
+  const { kept: shortFinal, carried: carriedOver } = splitCarryOvers(shortSorted, week, horizonDay);
+  if (carriedOver.length > 0) {
+    console.log(`Excluding ${carriedOver.length} carry-over item(s) already published in an earlier issue.`);
+  }
   console.log(
     `Candidates: ${inWindow.length} in window · shortlisted: ${shortlisted.length} · not shortlisted (low relevance): ${rejected.length}.`,
   );
@@ -213,10 +240,10 @@ async function main(): Promise<void> {
   // 5. LLM assist (optional) ----------------------------------------------------
   const llmCfg = llmConfigFromEnv();
   let llmAssisted = false;
-  let newEvents = shortSorted.filter((c) => c.candidate.isNew).map((c) => c.candidate.event);
+  let newEvents = shortFinal.filter((c) => c.candidate.isNew).map((c) => c.candidate.event);
   if (llmCfg && newEvents.length > 0) {
     const feedByEvent = new Map<string, RawFeedItem[]>(
-      shortSorted.map((c) => [c.candidate.event.id, c.candidate.primarySources]),
+      shortFinal.map((c) => [c.candidate.event.id, c.candidate.primarySources]),
     );
     console.log(`LLM assist: drafting ${newEvents.length} item(s) via ${llmCfg.model}.`);
     const suggestions = await draftSuggestions(newEvents, feedByEvent, llmCfg);
@@ -226,7 +253,7 @@ async function main(): Promise<void> {
 
   // Persist events (stable ids: re-runs update, never duplicate).
   const eventMap = new Map(loadEvents(root));
-  for (const c of shortSorted) {
+  for (const c of shortFinal) {
     const ev = c.candidate.event;
     if (c.candidate.isNew) {
       const llmVersion = newEvents.find((e) => e.id === ev.id);
@@ -242,7 +269,7 @@ async function main(): Promise<void> {
   const issuePath = path.join(root, "data", "issues", `${week}.json`);
   const existing = fs.existsSync(issuePath) ? (JSON.parse(fs.readFileSync(issuePath, "utf8")) as Issue) : null;
   const existingItems = existing ? existing.items.filter((id) => eventMap.has(id)) : [];
-  const newIds = shortSorted.map((c) => c.candidate.event.id).filter((id) => !existingItems.includes(id));
+  const newIds = shortFinal.map((c) => c.candidate.event.id).filter((id) => !existingItems.includes(id));
   const itemIds = [...existingItems, ...newIds];
   for (const evId of itemIds) {
     const ev = eventMap.get(evId)!;
@@ -283,6 +310,15 @@ async function main(): Promise<void> {
     runReport.not_shortlisted = [
       ...(runReport.not_shortlisted ?? []),
       ...knownOld.slice(0, NOT_SHORTLISTED_MAX),
+    ];
+  }
+  if (carriedOver.length > 0) {
+    runReport.not_shortlisted = [
+      ...(runReport.not_shortlisted ?? []),
+      ...carriedOver.slice(0, NOT_SHORTLISTED_MAX).map((c) => ({
+        title: c.candidate.event.title,
+        reason: "already published in an earlier issue; no fresh material update in the window",
+      })),
     ];
   }
   const emptyWeekSummary =
@@ -345,7 +381,7 @@ async function main(): Promise<void> {
     gitPrepare({ root, week });
   }
 
-  for (const c of shortSorted) saveEvent(root, eventMap.get(c.candidate.event.id)!);
+  for (const c of shortFinal) saveEvent(root, eventMap.get(c.candidate.event.id)!);
   writeJson(issuePath, issue);
   // Re-render EVERY week's outputs, not just this one: a run can update an
   // event that already appeared in an earlier week (status, dates, edits),
@@ -390,7 +426,11 @@ function reportToConsole(issue: Issue, events: Event[]): string {
   return lines.join("\n");
 }
 
-main().catch((e: unknown) => {
-  console.error(e instanceof Error ? e.stack ?? e.message : String(e));
-  process.exit(1);
-});
+// Only act as a CLI when run directly; tests import splitCarryOvers from
+// this module without triggering a pipeline run.
+if (import.meta.filename && path.resolve(process.argv[1] ?? "") === import.meta.filename) {
+  main().catch((e: unknown) => {
+    console.error(e instanceof Error ? e.stack ?? e.message : String(e));
+    process.exit(1);
+  });
+}
