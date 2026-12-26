@@ -49,10 +49,43 @@ jobs:
           exit "$code"
 
       - name: Validate the data tree
-        run: node scripts/pipeline/validate-data.ts
+        run: |
+          LOG=$(mktemp)
+          set +e
+          node scripts/pipeline/validate-data.ts > "$LOG" 2>&1
+          code=$?
+          set -e
+          cat "$LOG"
+          if [ "$code" -ne 0 ]; then
+            TAIL_MSG=$(tail -n 15 "$LOG" | tr '\n' ' ')
+            echo "::error::validate-data failed (exit $code, node $(node --version)). Output tail: ${TAIL_MSG:0:700}"
+          fi
+          exit "$code"
 
       - name: Committed renders match the datasets
-        run: node scripts/render-issue-outputs.ts --check
+        run: |
+          LOG=$(mktemp)
+          set +e
+          node scripts/render-issue-outputs.ts --check > "$LOG" 2>&1
+          code=$?
+          set -e
+          cat "$LOG"
+          if [ "$code" -ne 0 ]; then
+            TAIL_MSG=$(tail -n 15 "$LOG" | tr '\n' ' ')
+            echo "::error::render --check failed (exit $code, node $(node --version)). Output tail: ${TAIL_MSG:0:700}"
+          fi
+          exit "$code"
 
       - name: Build the website
-        run: node scripts/build-site.ts
+        run: |
+          LOG=$(mktemp)
+          set +e
+          node scripts/build-site.ts > "$LOG" 2>&1
+          code=$?
+          set -e
+          cat "$LOG"
+          if [ "$code" -ne 0 ]; then
+            TAIL_MSG=$(tail -n 15 "$LOG" | tr '\n' ' ')
+            echo "::error::build-site failed (exit $code, node $(node --version)). Output tail: ${TAIL_MSG:0:700}"
+          fi
+          exit "$code"

@@ -41,9 +41,23 @@ jobs:
 
       - name: Validate, verify renders and build the site
         run: |
-          node scripts/pipeline/validate-data.ts
-          node scripts/render-issue-outputs.ts --check
-          node scripts/build-site.ts
+          run_step() {
+            name="$1"; shift
+            LOG=$(mktemp)
+            set +e
+            "$@" > "$LOG" 2>&1
+            code=$?
+            set -e
+            cat "$LOG"
+            if [ "$code" -ne 0 ]; then
+              TAIL_MSG=$(tail -n 15 "$LOG" | tr '\n' ' ')
+              echo "::error::${name} failed (exit $code, node $(node --version)). Output tail: ${TAIL_MSG:0:700}"
+              exit "$code"
+            fi
+          }
+          run_step "validate-data" node scripts/pipeline/validate-data.ts
+          run_step "render-check" node scripts/render-issue-outputs.ts --check
+          run_step "build-site" node scripts/build-site.ts
 
       # Sets the Pages base URL; enablement: true also turns Pages on
       # (build_type: workflow) if it is not enabled yet.
