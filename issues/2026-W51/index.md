@@ -52,9 +52,9 @@ Event ID: `evt-a-shared-language-for-responsible-research-be97023d`
 
 ## 4. Building Capacity for Responsible Research Assessment: Lessons from FOLEC’s Evaluator Training
 
-**DORA (San Francisco Declaration on Research Assessment)** — updated · Latin America & Caribbean · topics: research-assessment · announcement
+**DORA (San Francisco Declaration on Research Assessment)** — new · Latin America & Caribbean · topics: research-assessment · announcement
 
-Published: 2026-12-18 · Updated: 2026-12-18 · Recorded: 2026-12-18
+Published: 2026-12-18 · Recorded: 2026-12-18
 
 Sources: [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/12/18/folec-evaluator-training/) (primary)
 
@@ -66,9 +66,9 @@ Event ID: `evt-building-capacity-for-responsible-research-assessment-986b36a3`
 
 ## 5. What’s Next for the GRC Responsible Research Assessment Working Group?
 
-**DORA (San Francisco Declaration on Research Assessment)** — updated · Global · topics: research-assessment · announcement
+**DORA (San Francisco Declaration on Research Assessment)** — new · Global · topics: research-assessment · announcement
 
-Published: 2026-12-18 · Updated: 2026-12-18 · Recorded: 2026-12-18
+Published: 2026-12-18 · Recorded: 2026-12-18
 
 Sources: [DORA (San Francisco Declaration on Research Assessment)](https://sfdora.org/2026/12/18/grc-working-group/) (primary)
 
